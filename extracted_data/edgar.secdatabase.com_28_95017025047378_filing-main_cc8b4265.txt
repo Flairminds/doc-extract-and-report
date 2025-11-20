@@ -1,0 +1,110 @@
+  
+**FORM 4** | ☐ |  Check this box if no longer subject to Section 16. Form 4 or Form 5 obligations may continue. _See_ Instruction 1(b).   
+---|---  
+|  **UNITED STATES SECURITIES AND EXCHANGE COMMISSION  
+Washington, D.C. 20549  
+  
+****STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP**  
+  
+Filed pursuant to Section 16(a) of the Securities Exchange Act of 1934, Section 17(a) of the Public Utility Holding Company Act of 1935 or Section 30(h) of the Investment Company Act of 1940  |  |  | OMB APPROVAL  
+---  
+| OMB Number: | 3235-0287  
+---|---  
+Expires: | 02/28/2011  
+Estimated average burden  
+hours per response | 0.5  
+  
+|  |  1. Name and Address of Reporting Person [*](http://edgar.secdatabase.com/28/95017025047378/filing-main.htm#*)  
+---  
+**[Abu Dhabi Investment Authority](http://www.secdatabase.com/CIK/0001362558)**  
+2. Issuer Name **and** Ticker or Trading Symbol   
+**[AGL Private Credit Income Fund](http://www.secdatabase.com/CIK/0002011498)** [NONE]  |  5. Relationship of Reporting Person(s) to Issuer  
+(Check all applicable) |  _____ Director  |  __X__ 10% Owner   
+---|---  
+_____ Officer (give title below)  |  _____ Other (specify below)   
+| (Last) | (First) | (Middle)  
+---|---|---  
+  
+211 CORNICHE STREET, PO BOX 3600 3. Date of Earliest Transaction (Month/Day/Year)   
+03/27/2025  
+| (Street)  
+---  
+  
+ABU DHABI, C0  (City) | (State) | (Zip)  
+---|---|---  
+4. If Amendment, Date Original Filed(Month/Day/Year)  
+|  6. Individual or Joint/Group Filing(Check applicable line) ______ Form Filed by One Reporting Person  
+__X__ Form Filed by More than One Reporting Person   
+**Table I - Non-Derivative Securities Acquired, Disposed of, or Beneficially Owned**  
+| 1.Title of Security (Instr. 3) | 2. Transaction Date (Month/Day/Year) | 2A. Deemed Execution Date, if any (Month/Day/Year) | 3. Transaction Code (Instr. 8) | 4. Securities Acquired (A) or Disposed of (D) (Instr. 3, 4 and 5) |  5. Amount of Securities Beneficially Owned Following Reported Transaction(s)  
+(Instr. 3 and 4)  | 6. Ownership Form: Direct (D) or Indirect (I) (Instr. 4) | 7. Nature of Indirect Beneficial Ownership (Instr. 4)  
+---|---|---|---|---|---|---|---  
+Code | V | Amount | (A) or (D) | Price  
+Common Shares of Beneficial Interest | 03/27/2025 |  | [P](http://document.secdatabase.com/Form_4) |  | 1,332,421.35 | A |  $25.11 | 10,059,535.53 | I | See Footnote ([1](http://edgar.secdatabase.com/28/95017025047378/filing-main.htm#F1 "The Common Shares of Beneficial Interest, par value $0.001 per share \("Common Shares"\) of AGL Private Credit Income Fund \(the "Issuer"\) reported herein are held directly by and beneficially owned by Platinum Bird C 2024 RSC Limited \("Platinum Bird"\).  Platinum Falcon B 2018 RSC Limited \("Platinum Falcon"\) is the sole owner of Platinum Bird.  Platinum International Investment Holdings RSC Limited \("Platinum Holdings"\) is the sole owner of Platinum Falcon, and Abu Dhabi Investment Authority \("ADIA" and, together with Platinum Bird, Platinum Falcon and Platinum Holdings, the "Reporting Persons"\) is the sole owner of Platinum Holdings. Therefore, Platinum Falcon, Platinum Holdings and ADIA may also be deemed to beneficially own the Common Shares reported herein."))   
+  
+  
+**Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned  
+(_e.g._ , puts, calls, warrants, options, convertible securities) ** 1. Title of Derivative Security  
+(Instr. 3)  | 2. Conversion or Exercise Price of Derivative Security | 3. Transaction Date (Month/Day/Year) | 3A. Deemed Execution Date, if any (Month/Day/Year) |  4. Transaction Code  
+(Instr. 8)  | 5. Number of Derivative Securities Acquired (A) or Disposed of (D) (Instr. 3, 4, and 5) | 6. Date Exercisable and Expiration Date (Month/Day/Year) | 7. Title and Amount of Securities Underlying Derivative Security (Instr. 3 and 4) | 8. Price of Derivative Security (Instr. 5) |  9. Number of Derivative Securities Beneficially Owned Following Reported Transaction(s) (Instr. 4)  | 10. Ownership Form of Derivative Security: Direct (D) or Indirect (I) (Instr. 4) | 11. Nature of Indirect Beneficial Ownership (Instr. 4)  
+---|---|---|---|---|---|---|---|---|---|---|---  
+Code | V | (A) | (D) | Date Exercisable | Expiration Date | Title | Amount or Number of Shares  
+  
+  
+**Reporting Owners** Reporting Owner Name / Address | Relationships  
+---|---  
+Director | 10% Owner | Officer | Other  
+[Abu Dhabi Investment Authority](http://www.secdatabase.com/CIK/0001362558)  
+211 CORNICHE STREET  
+PO BOX 3600  
+ABU DHABI, C0  |  |  X |  |   
+[Platinum International Investment Holding RSC Ltd](http://www.secdatabase.com/CIK/0001790748)  
+LEVEL 26, AL KHATEM TOWER, ABU DHABI  
+GLOBAL MARKET SQUARE, AL MARYAH ISLAND  
+ABU DHABI, C0  |  |  X |  |   
+[Platinum Falcon B 2018 RSC Ltd](http://www.secdatabase.com/CIK/0001790749)  
+LEVEL 26, AL KHATEM TOWER, ABU DHABI  
+GLOBAL MARKET SQUARE, AL MARYAH ISLAND  
+ABU DHABI, C0  |  |  X |  |   
+[Platinum Bird C 2024 RSC Ltd](http://www.secdatabase.com/CIK/0002042774)  
+LEVEL 26, AL KHATEM TOWER, ABU DHABI  
+GLOBAL MARKET SQUARE, AL MARYAH ISLAND  
+ABU DHABI, C0  |  |  X |  |   
+  
+
+**Explanation of Responses:**
+**1.** | The Common Shares of Beneficial Interest, par value $0.001 per share ("Common Shares") of AGL Private Credit Income Fund (the "Issuer") reported herein are held directly by and beneficially owned by Platinum Bird C 2024 RSC Limited ("Platinum Bird"). Platinum Falcon B 2018 RSC Limited ("Platinum Falcon") is the sole owner of Platinum Bird. Platinum International Investment Holdings RSC Limited ("Platinum Holdings") is the sole owner of Platinum Falcon, and Abu Dhabi Investment Authority ("ADIA" and, together with Platinum Bird, Platinum Falcon and Platinum Holdings, the "Reporting Persons") is the sole owner of Platinum Holdings. Therefore, Platinum Falcon, Platinum Holdings and ADIA may also be deemed to beneficially own the Common Shares reported herein.  
+---|---  
+  
+  
+| **Signatures** |   
+---|---|---  
+| _ABU DHABI INVESTMENT AUTHORITY, Name: /s/ Hamad Shahwan AlDhaheri, Title: Authorized Signatory, Name: /s/ Saif Surour AlMashghouni, Title: Authorized Signatory_ | _03/31/2025_  
+| _PLATINUM INTERNATIONAL INVESTMENT HOLDINGS RSC LIMITED, Name: /s/ Ahmed Salem Abdulla AlNeyadi, Title: Authorized Signatory, Name: /s/ Mubarak Awad Qanazel AlAmeri, Title: Authorized Signatory_ | _03/31/2025_  
+| _PLATINUM FALCON B 2018 RSC LIMITED, Name: /s/ Ahmed Salem Abdulla AlNeyadi, Title: Authorized Signatory, Name: /s/ Mubarak Awad Qanazel AlAmeri, Title: Authorized Signatory_ | _03/31/2025_  
+| _PLATINUM BIRD C 2024 RSC LIMITED, Name: /s/ Ahmed Salem Abdulla AlNeyadi, Title: Authorized Signatory, Name: /s/ Mubarak Awad Qanazel AlAmeri, Title: Authorized Signatory_ | _03/31/2025_  
+| ** Signature of Reporting Person | Date  
+Reminder: Report on a separate line for each class of securities beneficially owned directly or indirectly.  
+* If the form is filed by more than one reporting person, _see_ Instruction 4 (b)(v).   
+** Intentional misstatements or omissions of facts constitute Federal Criminal Violations _See_ 18 U.S.C. 1001 and 15 U.S.C. 78ff(a).   
+Note: File three copies of this Form, one of which must be manually signed. If space is insufficient, _see_ Instruction 6 for procedure.   
+**Persons who respond to the collection of information contained in this form are not required to respond unless the form displays a currently valid OMB Number.**  
+Exhibit 99.1
+Form 4 Joint Filer Information
+|   
+---|---  
+Name: | Platinum International Investment Holdings RSC Limited  
+Address: |  Level 26 Al Khatem Tower Abu Dhabi Global Market Square Al Maryah Island Abu Dhabi, United Arab Emirates  
+Date of Event Requiring Statement: | 03/27/2025  
+|   
+---|---  
+Name: | Platinum Falcon B 2018 RSC Limited  
+Address: |  Level 26 Al Khatem Tower Abu Dhabi Global Market Square Al Maryah Island Abu Dhabi, United Arab Emirates  
+Date of Event Requiring Statement: | 03/27/2025  
+* * *
+|   
+---|---  
+Name: | Platinum Bird C 2024 RSC Limited  
+Address: |  Level 26 Al Khatem Tower Abu Dhabi Global Market Square Al Maryah Island Abu Dhabi, United Arab Emirates  
+Date of Event Requiring Statement: | 03/27/2025  
+* * *

@@ -1,0 +1,31 @@
+Here is a structured list of key data points extracted from the provided text:
+
+*   **Report Name:** Schedule 13G Amendment Filing (No. 1) for Playa Hotels & Resorts N.V.
+*   **Financial Figures:**
+    *   **Beneficial Ownership (Abu Dhabi Investment Authority & PHR Investments Sarl):**
+        *   Aggregate Amount Beneficially Owned: 6,380,498 Ordinary Shares
+        *   Shared Voting Power: 6,380,498 Ordinary Shares
+        *   Shared Dispositive Power: 6,380,498 Ordinary Shares
+        *   Percent of Class Represented: 6.1%
+    *   **Breakdown of Beneficially Owned Shares:**
+        *   Currently held Ordinary Shares: 5,972,955
+        *   Ordinary Shares issuable from earnout warrants: 118,319
+        *   Ordinary Shares issuable from founder warrants: 289,224 (from 867,672 founder warrants)
+    *   **Total Ordinary Shares Outstanding (for calculation basis):** 103,871,729
+        *   Includes 103,464,186 Ordinary Shares outstanding as of March 12, 2017.
+*   **Strategic Decisions:**
+    *   **Investment Stance:** Reporting Persons state that securities were not acquired or held for the purpose of changing or influencing the control of the issuer.
+*   **Guidance & Outlook:**
+    *   No future projections, forecasts, or revisions to guidance provided by the issuer.
+*   **Key Names/Dates/Events:**
+    *   **Issuer:** Playa Hotels & Resorts N.V.
+    *   **Reporting Persons:** Abu Dhabi Investment Authority (ADIA), PHR Investments Sarl (wholly owned subsidiary of ADIA)
+    *   **CUSIP Number:** N70544106
+    *   **Date of Event Requiring Filing:** March 11, 2017
+    *   **Filing Date:** March 22, 2017
+    *   **Shares Outstanding Date (for calculation):** March 12, 2017
+    *   **Filing Type:** Schedule 13G, filed under Rule 13d-1(c)
+    *   **Securities Class:** Ordinary Shares, par value €0.10 per share
+    *   **Signatories:** Mohamed Rashid Mohamed Obaid Almeheiri (ADIA), Frank Veenstra (PHR Investments Sarl)
+*   **Market Sentiment:**
+    *   "the securities referred to above were not acquired and are not held for the purpose of or with the effect of changing or influencing the control of the issuer of the securities and were not acquired and are not held in connection with or as a participant in any transaction having that purpose or effect, other than activities solely in connection with a nomination under § 240.14a-11." (Indicates passive investment intent.)

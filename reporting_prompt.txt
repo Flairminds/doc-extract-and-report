@@ -1,0 +1,28 @@
+Generate a comprehensive investment synergy report for a potential business deal between Edelweiss EAAA and the Abu Dhabi Investment Authority (ADIA). The analysis must focus on presenting information that positively impacts the deal by highlighting alignment between both parties' current portfolios and future strategic objectives.
+The report should address the following key areas:
+
+ADIA's Current Strategic Focus: Detail ADIA's most recent (last 24 months) investments in India and globally in Private Credit, Real Assets, Infrastructure Yield, and Energy Transition. Identify specific sectors, investment sizes, and named co-investors/partners.
+Synergy Mapping: Cross-reference ADIA's recent investment themes with Edelweiss EAAA's core strengths and current portfolio (e.g., Private Credit, Real Assets, Infrastructure, Energy Transition). Explicitly identify 3-5 specific overlap areas or complementary asset classes that represent the highest potential for a joint venture or co-investment.
+Value Proposition for ADIA: Based on the synergy mapping, create 3-5 high-impact bullet points outlining how a partnership with Edelweiss EAAA would offer ADIA a unique, de-risked channel to access high-yield opportunities in the Indian Private Credit and Real Assets space, particularly in line with their long-term value mandate.
+Risk Mitigation & Governance: Summarize ADIA's published statements or reported practices on ESG/sustainability (especially in energy transition), risk management, and governance standards. Then, explicitly connect Edelweiss EAAA's publicly available governance framework and sustainability initiatives to these ADIA priorities to demonstrate alignment and build confidence.
+
+For ADIA we should add the following:
+What are their other global initiatives
+How much new capital have they deployed by each year. Which are the most active sectors for each year
+Which sectors are they investing globally
+Who are the key personnel for India. What is their background. How long have they been there
+Who are some key recent hires from where (globally)
+What are the largest investments--> by country  and by sector
+What are the risk management strategies that they employ
+Have they identified risks that they actively track
+
+For Edelweiss we should add the following:
+Who are the key investors
+What are the largest investments --> current and past
+What are the largest exits
+What are the annualized returns if possible by strategy
+Who are the key personal and key portfolio managers 
+Which sectors do they invest in
+What are the risk management strategies
+Key recent hires
+Key recent leaves

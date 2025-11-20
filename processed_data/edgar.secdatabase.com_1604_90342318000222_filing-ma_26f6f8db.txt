@@ -1,0 +1,43 @@
+Here is the structured list of key data points extracted from the provided text:
+
+**Report Name:**
+*   SCHEDULE 13G/A (Amendment No. 1) for Athene Holding Ltd.
+
+**Financial Figures:**
+*   **Revenue:** Not specified in this document.
+*   **Net Income:** Not specified in this document.
+*   **EPS (reported and consensus):** Not specified in this document.
+*   **Operating Margins:** Not specified in this document.
+*   **CAPEX:** Not specified in this document.
+*   **Cash on Hand:** Not specified in this document.
+*   **Debt Levels:** Not specified in this document.
+*   **Other Key Metrics (Ownership-Related):**
+    *   Athene Holding Ltd. Total Class A Common Stock (outstanding and convertible as of March 5, 2018): 190,019,784 shares
+    *   Abu Dhabi Investment Authority (ADIA) Aggregate Amount Beneficially Owned: 28,585 shares
+    *   ADIA Percent of Class A Common Stock: 0.014%
+    *   Procific Aggregate Amount Beneficially Owned: 0 shares
+    *   Procific Percent of Class A Common Stock: 0%
+
+**Strategic Decisions:**
+*   No mergers, acquisitions, divestitures, share repurchases, changes in dividend policy, or significant R&D initiatives by the issuer (Athene Holding Ltd.) are mentioned.
+*   Reporting persons (ADIA and Procific) explicitly state the securities were acquired and are held "in the ordinary course of business" and "not for the purpose of or with the effect of changing or influencing the control of the issuer."
+
+**Guidance & Outlook:**
+*   No future projections, forecasts, or revisions to previous guidance are provided in this document.
+
+**Key Names/Dates/Events:**
+*   **Issuer:** Athene Holding Ltd.
+*   **Reporting Persons:** Abu Dhabi Investment Authority (ADIA), Procific (wholly owned subsidiary of ADIA)
+*   **Filing Type:** Schedule 13G/A (Amendment No. 1), filed under Rule 13d-1(c).
+*   **Event Date Requiring Filing:** March 9, 2018.
+*   **Filing Date (Signed):** April 23, 2018.
+*   **Crucial Event:** Reporting person (ADIA) ceased to be the beneficial owner of more than five percent (5%) of the Class A Common Stock.
+*   **Issuer Security:** Class A Common Stock, par value $0.001 per share.
+*   **CUSIP Number:** G0684D107.
+*   **ADIA Organization:** Public institution established by the Government of the Emirate of Abu Dhabi, UAE.
+*   **Procific Organization:** Company organized under the laws of the Cayman Islands, British West Indies.
+*   **Key Signatories (ADIA):** Hamad Shahwan Surour Shahwan AlDhaheri, Ahmed Mohamed Ghubash Saeed AlMarri.
+*   **Key Signatories (Procific):** Humaid Bin Butti Bin Humaid Bin Bishr AlMarri, Mohamed Fahed Mohamed Abdulla AlMazrouei.
+
+**Market Sentiment:**
+*   **Reporting Person Intent:** The reporting persons certify that the securities were held "in the ordinary course of business" and "not for the purpose of or with the effect of changing or influencing the control of the issuer," indicating a passive investment stance.

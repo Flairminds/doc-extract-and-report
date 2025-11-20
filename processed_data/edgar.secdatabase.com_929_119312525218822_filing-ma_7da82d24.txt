@@ -1,0 +1,33 @@
+Here's a structured list of key data points extracted from the provided text:
+
+*   **Report Name:**
+    *   FORM 4 - Statement of Changes in Beneficial Ownership
+
+*   **Financial Figures:**
+    *   **Securities Acquired:** 4,561,402.03 Common Shares of Beneficial Interest
+    *   **Acquisition Price per Share:** $24.62
+    *   **Beneficial Ownership Following Transaction:** 18,362,831.2 Common Shares
+    *   *Note: Revenue, Net Income, EPS, operating margins, CAPEX, cash on hand, and debt levels are not reported in this FORM 4 filing.*
+
+*   **Strategic Decisions:**
+    *   **Share Acquisition:** Abu Dhabi Investment Authority (ADIA), indirectly through its wholly-owned subsidiaries, acquired 4,561,402.03 Common Shares of AGL Private Credit Income Fund.
+    *   **Ownership Status:** ADIA is a 10% owner of AGL Private Credit Income Fund.
+
+*   **Guidance & Outlook:**
+    *   *No specific guidance or outlook information is provided in this FORM 4 filing.*
+
+*   **Key Names/Dates/Events:**
+    *   **Issuer:** AGL Private Credit Income Fund
+    *   **Reporting Person (Primary):** Abu Dhabi Investment Authority (ADIA)
+    *   **Indirect Reporting Persons:**
+        *   Platinum International Investment Holdings RSC Limited
+        *   Platinum Falcon B 2018 RSC Limited
+        *   Platinum Bird C 2024 RSC Limited
+    *   **Date of Earliest Transaction:** 09/24/2025
+    *   **Filing/Signature Date:** 09/26/2025
+    *   **Transaction Type:** Purchase (Code P)
+    *   **Key Signatories (for ADIA):** Hamad Shahwan AlDhaheri (Authorized Signatory), Saif Surour AlMashghouni (Authorized Signatory)
+    *   **Key Signatories (for Platinum entities):** Ahmed Salem Abdulla AlNeyadi (Authorized Signatory), Mubarak Awad Qanazel AlAmeri (Authorized Signatory)
+
+*   **Market Sentiment:**
+    *   *No direct quotes or language indicating market outlook or operational risk factors are provided in this FORM 4 filing.*

@@ -1,0 +1,39 @@
+Here is a structured list of key data points extracted from the provided text:
+
+**Report Name:** Tax Ruling Case Study: Copal Partners Limited, 359 Equity Trust Jersey, and Abu Dhabi Investment Authority (ADIA) - Indian Taxability of Foreign Trust Investments
+
+**Financial Figures:**
+*   **Capital Commitment:** $200 million made by the settler (ADIA) to the trust.
+*   **Investment Type:** Investment in debt securities in India, specifically non-convertible debenture funds.
+*   **Tax Outcome:** Income derived from the $200 million investment is held to be non-taxable in India for the assessee (ADIA).
+
+**Strategic Decisions:**
+*   **Investment Structure:** Used a Jersey-registered trust (359 Equity Trust Jersey Limited) as an indirect route for investment in Indian debt markets.
+*   **Beneficiary Status:** The assessee (ADIA) was both the settler and sole beneficiary of the trust.
+*   **Regulatory Registration:** The trust was registered as a Foreign Institutional Investor (FII) and later as a Foreign Portfolio Investor (FPI) with SEBI.
+*   **Tax Nexus Avoidance:** Assessee maintained no permanent establishment, fixed place of business, business connection, or operations in India to avoid local taxability.
+*   **Commercial Expediency:** Assessee argued the trust structure was for "commercial expediency" rather than tax avoidance.
+
+**Guidance & Outlook:**
+*   **Prior AAR Ruling (Quashed):** The Authority of Advance Ruling (AAR) previously held the trust income taxable in India, considering foreign trust laws not applicable and the structure as a tax avoidance device.
+*   **Court Overruling:** The court quashed the AAR's ruling, determining that the income accruing to the trust is not chargeable to tax in India.
+*   **DTAA Application:** The court affirmed that Article 24 of the India-UAE Double Taxation Avoidance Agreement (DTAA) applies, exempting the income for the UAE-resident beneficial owner.
+*   **Revocable Transfer:** The court concluded the contribution to the trust was a "recoverable transfer," making the income assessable in the hands of the assessee (ADIA), thereby attracting DTAA benefits.
+*   **Future Regulatory Change:** A proposed amendment to Article 24 of the DTAA (effective April 1, 2021) suggests that indirect approval of income might no longer be eligible for treaty benefits.
+
+**Key Names/Dates/Events:**
+*   **Assessee:** Abu Dhabi Investment Authority (ADIA)
+*   **Trustee:** 359 Equity Trust Jersey Limited (ETL)
+*   **Related Parties:** Copal Partners Limited
+*   **Jurisdictions:** India, UAE, Jersey, British Virgin Islands
+*   **Regulatory/Judicial Bodies:** Authority of Advance Ruling (AAR), SEBI (Securities and Exchange Board of India)
+*   **Indian Legislation:** Indian Income Tax Act (Sections 5(2), 10, 61, 62, 63, 90, 160, 161, 245V), Indian Trust Act 1982.
+*   **Foreign Legislation:** Jersey Law 1984 (Trusts).
+*   **International Treaty:** India-UAE Double Taxation Avoidance Agreement (DTAA) - Article 24.
+*   **International Convention:** Hague Trust Convention (India had not ratified as of July 18, mentioned as context for foreign trust law applicability).
+*   **Effective Date:** Proposed DTAA amendment effective April 1, 2021.
+*   **Event:** AAR ruling (dated "18 22" - precise year unclear) was quashed and set aside by the court.
+
+**Market Sentiment:**
+*   **Initial AAR View (Negative):** The AAR viewed the trust structure as a "manipulation" or "device" "designed by the taxpayer to reduce the tax liability."
+*   **Court's Final View (Positive for Assessee):** The court found "no attempt whatsoever to reduce the tax liability by using a trust structure," and the speaker referred to the court's judgment as "very good judgment," confirming the income "is not taxable."

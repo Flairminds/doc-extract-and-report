@@ -1,0 +1,34 @@
+Here's the structured list of key data points extracted from the provided text:
+
+*   **Report Name:**
+    *   FORM 4 - Statement of Changes in Beneficial Ownership
+
+*   **Financial Figures:**
+    *   *No issuer-specific financial figures (Revenue, Net Income, EPS, operating margins, CAPEX, cash on hand, debt levels) are reported in this Form 4 filing.*
+    *   **Transaction Price:** $25.11 per Common Share of Beneficial Interest
+    *   **Par Value:** $0.001 per Common Share
+
+*   **Strategic Decisions:**
+    *   *No strategic decisions by the issuer (AGL Private Credit Income Fund) are reported in this Form 4 filing.*
+    *   **Strategic Investment (by Reporting Person):** Abu Dhabi Investment Authority (through its subsidiaries) increased its beneficial ownership in AGL Private Credit Income Fund.
+
+*   **Guidance & Outlook:**
+    *   *No future projections, forecasts, or revisions to guidance are reported in this Form 4 filing.*
+
+*   **Key Names/Dates/Events:**
+    *   **Issuer:** AGL Private Credit Income Fund (Ticker: NONE)
+    *   **Reporting Person(s) & Relationship:**
+        *   Abu Dhabi Investment Authority (ADIA): 10% Owner (Indirect)
+        *   Platinum International Investment Holdings RSC Limited: 10% Owner (Indirect)
+        *   Platinum Falcon B 2018 RSC Limited: 10% Owner (Indirect)
+        *   Platinum Bird C 2024 RSC Limited: 10% Owner (Direct holder of shares)
+    *   **Transaction Event:** Acquisition of Common Shares of Beneficial Interest by the Reporting Persons.
+    *   **Transaction Date:** March 27, 2025
+    *   **Securities Acquired:** 1,332,421.35 Common Shares of Beneficial Interest
+    *   **Total Securities Beneficially Owned Following Transaction:** 10,059,535.53 Common Shares (held indirectly by ADIA through its subsidiaries)
+    *   **Filing Date:** March 31, 2025
+    *   **Authorized Signatories (for ADIA):** Hamad Shahwan AlDhaheri, Saif Surour AlMashghouni
+    *   **Authorized Signatories (for Platinum entities):** Ahmed Salem Abdulla AlNeyadi, Mubarak Awad Qanazel AlAmeri
+
+*   **Market Sentiment:**
+    *   *No direct quotes or language indicating market outlook or operational risk factors are reported in this Form 4 filing.*

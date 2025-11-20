@@ -1,0 +1,32 @@
+Here is the structured list of key data points extracted from the provided text:
+
+*   **Report Name:**
+    *   FORM 4 - Statement of Changes in Beneficial Ownership
+
+*   **Financial Figures:**
+    *   **Shares Disposed (Common Stock):** 2,971
+    *   **Price per Share (Disposition):** $24.48
+    *   **Total Value of Disposition:** $72,735.08 (2,971 shares * $24.48/share)
+    *   **Total Beneficial Ownership Following Transaction:** 38,546,486 shares of Common Stock (direct and indirect, including warrants)
+    *   **Revere Holdings Ltd. Direct Common Stock:** 29,721,074 shares
+    *   **Revere Holdings Ltd. Warrants:** 5,549,327 warrants (representing 6,430,560 shares of Common Stock)
+    *   **Abu Dhabi Investment Authority Direct Common Stock:** 328,148 shares
+    *   **Abu Dhabi Investment Authority Managed Common Stock:** 2,066,704 shares
+    *   *Note: Company-level financial metrics such as Revenue, Net Income, EPS, operating margins, CAPEX, cash on hand, or debt levels are not disclosed in this filing.*
+
+*   **Strategic Decisions:**
+    *   **Stock Disposition:** Abu Dhabi Investment Authority (through Revere Holdings Limited) disposed of a portion of its Common Stock holdings in General Growth Properties, Inc.
+
+*   **Guidance & Outlook:**
+    *   No information available in this document.
+
+*   **Key Names/Dates/Events:**
+    *   **Issuer:** General Growth Properties, Inc. (Ticker: GGP)
+    *   **Reporting Persons:** Abu Dhabi Investment Authority (ADIA), Revere Holdings Limited
+    *   **Relationship to Issuer:** 10% Owner
+    *   **Transaction Date:** September 2, 2014
+    *   **Filing Date (Signatures):** September 3, 2014
+    *   **Signatories:** Juma Khamis Mugheer Jaber Alkhyeli (ADIA), Khadem Mohamed Matar Mohamed AlRemeithi (Revere Holdings Ltd), Thomas Richard Arnold (Revere Holdings Ltd)
+
+*   **Market Sentiment:**
+    *   No information available in this document; it is a factual regulatory filing.

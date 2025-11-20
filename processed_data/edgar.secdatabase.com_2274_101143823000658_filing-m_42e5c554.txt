@@ -1,0 +1,64 @@
+Here is a structured list of key data points extracted from the provided text:
+
+*   **Report Name:** Schedule 13D Filing - Abu Dhabi Investment Authority's Acquisition in Jefferies Credit Partners BDC Inc.
+
+*   **Financial Figures:**
+    *   **Issuer Common Stock Par Value:** $0.001 per share
+    *   **Issuer Shares Outstanding (as of December 7, 2023):** 8,685,749 shares
+    *   **Total Commitment by Platinum Falcon:** $625,000,000 (aggregate amount for future share purchases)
+    *   **First Purchase Amount:** $123,500,000
+    *   **Shares Purchased (First Purchase):** 8,395,649 shares
+    *   **Per Share Purchase Price (First Purchase):** $14.71
+    *   **Aggregate Amount Beneficially Owned by Reporting Persons:** 8,395,649 shares
+    *   **Percent of Class Represented by Reporting Persons:** 96.7%
+    *   **Sole Voting Power (due to Voting Trust Agreement):** 425,601 shares (for each Reporting Person)
+    *   **Sole Dispositive Power:** 8,395,649 shares (for each Reporting Person)
+    *   **Source of Funds for Purchase:** Working capital of Platinum Falcon
+    *   *Revenue, Net Income, EPS, Operating Margins, CAPEX, Cash on Hand, Debt Levels:* Not reported in this Schedule 13D filing.
+
+*   **Strategic Decisions:**
+    *   **Acquisition of Significant Stake:** Platinum Falcon B 2018 RSC Limited (indirectly owned by Abu Dhabi Investment Authority) acquired 96.7% of Jefferies Credit Partners BDC Inc. Common Stock.
+    *   **Subscription Agreement:** Platinum Falcon committed to purchase shares totaling $625 million from the Issuer.
+    *   **First Tranche Purchase:** Platinum Falcon executed the first part of its commitment, purchasing 8,395,649 shares for $123,500,000.
+    *   **Voting Trust Agreement:** Platinum Falcon irrevocably transferred voting and consent rights for shares exceeding 4.9% of outstanding Common Stock to a Trustee (Delaware Trust Company), who will vote according to recommendations from a Voting Consultant (Glass, Lewis & Co., LLC). Platinum Falcon retains voting rights for 4.9% of its holdings.
+    *   **Membership Interest in HoldCo:** In exchange for the Subscription Agreement and purchase commitments, Platinum Falcon received a membership interest in Jefferies Credit Management Holdings LLC (HoldCo), which owns a membership interest in the Issuer's investment adviser.
+    *   **Transfer Restrictions:** Platinum Falcon's ability to transfer Common Stock is subject to Issuer's prior written consent, eligibility/suitability requirements, and securities law exemptions.
+    *   **Board Observer Right:** Platinum Falcon obtained the right to designate one non-voting observer to the Issuer’s Board of Directors.
+    *   **Advisory Agreement Control:** The Issuer's Investment Advisory Agreement cannot be terminated by the Adviser without Platinum Falcon's prior written consent (except for legal/regulatory compliance).
+    *   **Investment Policy Constraint:** As long as Platinum Falcon holds ≥50% of Common Stock, the Issuer will not invest in assets expected to produce income not entitled to the portfolio interest exemption under the Internal Revenue Code (subject to a de minimis exemption).
+    *   **Future Secondary Placement Assistance:** After the second anniversary of the first purchase, the Manager will use commercially reasonable efforts to assist Platinum Falcon in making secondary placements of its shares, if requested.
+    *   **Potential for Future Influence:** Reporting Persons may acquire more shares, dispose of shares, engage with management/board, discuss with other shareholders, and propose changes to capitalization, board composition, or operations.
+
+*   **Guidance & Outlook:**
+    *   **Reporting Persons' Assessment:** The Reporting Persons continuously assess the Issuer’s business, financial condition, results of operations and prospects, general economic conditions, other developments, and additional investment opportunities.
+    *   **Future Actions by Reporting Persons:** Depending on assessments, Reporting Persons may acquire additional securities, sell/redeem shares, or make proposals concerning changes to the Issuer's capitalization, Board composition, or operations.
+    *   *Issuer-specific future projections, forecasts, or revisions:* Not reported in this Schedule 13D filing.
+
+*   **Key Names/Dates/Events:**
+    *   **Issuer:** Jefferies Credit Partners BDC Inc.
+    *   **Reporting Persons:**
+        *   Abu Dhabi Investment Authority (ADIA)
+        *   Platinum International Investment Holding RSC Limited
+        *   Platinum Falcon B 2018 RSC Limited
+    *   **Other Key Entities/Individuals:**
+        *   Turner Herbert (Contact for Notices for ADIA)
+        *   Delaware Trust Company (Trustee)
+        *   Glass, Lewis & Co., LLC (Voting Consultant)
+        *   Senior Credit Investments, LLC
+        *   Jefferies Credit Management Holdings LLC (HoldCo)
+        *   Jefferies Credit Management, LLC (Investment Adviser of the Issuer)
+        *   Jefferies Credit Partners LLC (Manager)
+        *   H.H. Sheikh Hamed bin Zayed Al Nahyan (ADIA Managing Director)
+        *   Various other named members of ADIA Investment Committee and Platinum Holding/Falcon boards of directors.
+    *   **Crucial Dates:**
+        *   **July 17, 2023:** Date of entry into Subscription Agreement and Voting Trust Agreement.
+        *   **November 28, 2023:** Issuer delivered notice for the first purchase.
+        *   **December 5, 2023:** Platinum Falcon paid the First Purchase Amount.
+        *   **December 7, 2023:** Date of event requiring filing (first purchase date); also the date for shares outstanding calculation.
+        *   **December 13, 2023:** Filing date of Schedule 13D.
+    *   **Significant Events:**
+        *   Filing of a Schedule 13D with the SEC.
+        *   Execution of a Voting Trust Agreement for a substantial equity stake.
+
+*   **Market Sentiment:**
+    *   *No direct quotes or language indicating market outlook or operational risk factors from the Issuer are present in this Schedule 13D filing.* The document primarily describes the acquisition and intentions of the reporting entity.

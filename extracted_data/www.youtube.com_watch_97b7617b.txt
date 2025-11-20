@@ -1,0 +1,100 @@
+YouTube Transcript (video_id=8y0apnPuSOA)
+
+foreign
+I'm Joanna Simpson here at quantmines
+International in Barcelona joining me
+now is Alex Lipton Global head of
+quantitative research and development at
+Abu Dhabi investment Authority thank you
+very much for joining us if I could
+start just by asking you how are you
+finding the conference so far well I
+find it very enjoyable I met a lot of
+old friends and made some new ones so
+the topics are quite awkward with the
+latest development so it's a lot to go
+for it and just tell me a bit about your
+background prior to Adia oh I have been
+doing many things in many countries and
+you know for a variety of reasons right
+so I was born in Brandon Moscow so in
+the Soviet Union I graduated from Moscow
+State University in pure mathematics I
+have a PhD in this field and then I came
+to the United States I briefly worked as
+a professor for several years until I
+became a full tenured professor at the
+University of Illinois I also worked for
+the US government at Los Alamos National
+Laboratories and advisor and then in
+1997 I switched to banking for some
+reasons which but actually nothing to do
+with money but it was just solving a
+geographical to body problem and so I
+started at Bankers Trust which was a
+fabled place for you know company
+derivatives and stuff like that and
+after that I worked a couple other banks
+at Citadel which is a hedge fund in
+Chicago then at Merrill Lynch in London
+then at Bank of America when Bank of
+America bought Maryland where I became a
+co-head of the Quan team and then after
+a while after working 10 years and all
+in all and Bank of America left to start
+my own business so I co-founded the
+company named Silo which is based in
+Portland Oregon and deals with payments
+and things of that nature and then in
+2022 I joined the idea so that's a
+nutshell what I have been doing and why
+did you join idea oh well idea is a very
+exciting place to be you know a while
+back a couple of years back it made a
+decision to
+um emphasize analytical and quantitative
+aspect of the investment process and and
+started to build what is called the Q
+team which eventually uh expanded into
+strategy and planning it became an
+important ingredient of the strategy and
+planning department some of my
+distinguished colleagues who were there
+already including my
+dear friend and co-author Marcus Lopez
+The Prado was whom we got
+um by side Quant of the Year award here
+last year I suppose anyway
+um and so I just joined it and never
+looked back it's proved to be a very
+very exciting place to be great and one
+of the most important topics the Quan
+profession needs to address at the
+moment right it's a very interesting
+question in a sense that there are
+numerous developments which have
+completely reoriented the direction of
+the profession from when I started at
+Bankers Trust where derivatives were All
+the Rage to current situation when on
+the one hand the sell side requires uh
+emphasis on risk management and things
+related to risk management and on the
+buy side which I represented the moment
+after so many years on the sell side I
+think the scientific investment
+investing becomes very very important
+the other area which I am personally
+excited about is the application of
+distributed Ledger technology in finance
+so right now we're going through very
+very turbulent times in this particular
+area but I think that in the long run
+you know some of the applications of
+this technology including decentralized
+finance and things related to Central
+Bank digital currencies would become of
+a great import for the profession lots
+to be working on then Alex Lipton thank
+you very much thank you very much I
+appreciate it goodbye

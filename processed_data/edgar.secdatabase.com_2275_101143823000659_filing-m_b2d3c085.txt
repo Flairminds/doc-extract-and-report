@@ -1,0 +1,51 @@
+Here is a structured list of key financial data points extracted from the provided text:
+
+**Report Name:**
+*   Schedule 13D Filing - Senior Credit Investments, LLC
+
+**Financial Figures:**
+*   **Issuer Outstanding Common Units (as of Dec 7, 2023):** 30,958
+*   **Platinum Falcon Initial Investment Commitment:** $300,000,000
+*   **Platinum Falcon Option to Increase Commitment:** Up to $625,000,000
+*   **First Purchase Amount (Platinum Falcon):** $56,000,000
+*   **Common Units Purchased in First Tranche:** 29,958 units
+*   **Per Common Unit Purchase Price:** $1,869.23
+*   **Amount Remitted to Platinum Falcon (post-purchase adjustment):** $1,607.66
+*   **Aggregate Amount Beneficially Owned by Reporting Persons:** 29,958 Common Units
+*   **Percent of Class Owned by Reporting Persons:** 96.8%
+*   **Source of Funds for Purchase:** Platinum Falcon's working capital
+*   *Note: Specific financial figures for Issuer's Revenue, Net Income, EPS, operating margins, CAPEX, cash on hand, or debt levels were not provided in this regulatory filing.*
+
+**Strategic Decisions:**
+*   **Significant Investment:** Platinum Falcon (an entity ultimately owned by Abu Dhabi Investment Authority) entered into a Subscription Agreement to purchase Common Units of Senior Credit Investments, LLC, committing to $300 million with an option to increase to $625 million.
+*   **Initial Acquisition:** Platinum Falcon completed an initial purchase of 29,958 Common Units for $56 million.
+*   **Governance & Control via Voting Trust:** Platinum Falcon irrevocably transferred voting and consent rights for Common Units exceeding 4.9% of outstanding shares (Subject Shares) to a Trustee (Delaware Trust Company), with a Voting Consultant (Glass, Lewis & Co., LLC) providing voting recommendations.
+*   **Transfer Restrictions:** Transfers of Common Units require prior written consent of the Issuer (not to be unreasonably withheld/delayed) before any potential listing on a national securities exchange. Transfers to affiliates are permitted under certain conditions.
+*   **Board Observer Right:** Platinum Falcon secured the right to designate one non-voting observer to the Issuer’s Board of Directors.
+*   **Adviser Termination Consent:** Platinum Falcon’s prior written consent is required for Jefferies Credit Management LLC (the Adviser) to terminate its Investment Advisory Agreement with the Issuer (except for regulatory compliance).
+*   **Investment Strategy Limitation for Issuer:** The Issuer agreed not to invest in assets expected to produce income not entitled to the portfolio interest exemption under the Internal Revenue Code (subject to a de minimis exemption).
+*   **Liquidity Provision:** The Issuer committed to providing Platinum Falcon quarterly liquidity up to the amount of available uncommitted capital once Platinum Falcon's total purchases reach $300 million.
+*   **Membership Interest:** Platinum Falcon received a membership interest in Jefferies Credit Management Holdings LLC (HoldCo), which holds a membership interest in the Adviser.
+
+**Guidance & Outlook:**
+*   **Reporting Persons' Investment Assessment:** The Reporting Persons continuously evaluate the Issuer’s business, financial condition, results of operations, prospects, general economic conditions, and alternative investment opportunities.
+*   **Potential Future Investment Actions:** Depending on these assessments, the Reporting Persons may acquire additional securities, sell/redeem existing holdings, engage in discussions with Issuer management/Board, or propose changes to the Issuer's capitalization, Board composition, or operations.
+*   *Note: This section describes the Reporting Persons' potential future actions and considerations regarding their investment, rather than specific financial or operational guidance provided by the Issuer itself.*
+
+**Key Names/Dates/Events:**
+*   **Issuer:** Senior Credit Investments, LLC
+*   **Reporting Persons:** Abu Dhabi Investment Authority (ADIA), Platinum International Investment Holding RSC Limited, Platinum Falcon B 2018 RSC Limited
+*   **Adviser/Investment Manager:** Jefferies Credit Management LLC
+*   **Trustee (Voting Trust):** Delaware Trust Company
+*   **Voting Consultant:** Glass, Lewis & Co., LLC
+*   **Date of Event Requiring Filing:** December 7, 2023 (First Purchase Date for Common Units)
+*   **Schedule 13D Filing Date:** December 13, 2023
+*   **Key Agreement Dates (Subscription, Voting Trust, Letter Agreement):** July 17, 2023
+*   **First Purchase Notice Delivered:** November 28, 2023
+*   **First Purchase Amount Paid:** December 5, 2023
+*   **Key Individuals (ADIA Managing Director & Investment Committee Members):** H.H. Sheikh Hamed bin Zayed Al Nahyan (Managing Director), H.H. Sheikh Mohammed bin Khalifa bin Zayed Al Nahyan, H.E. Khalil Mohammed Sharif Foulathi, Majed Salem Khalifa Rashed Alromaithi, Khalifa Matar Khalifa Saif Almheiri, Hamad Shahwan Surour Shahwan Aldhaheri, Dhaen Mohamed Al Hameli, Nasser Shotait Al Ketbi, Mohamed Rashid Al Mheiri, Juma Khamis Al Khyeli.
+
+**Market Sentiment:**
+*   **Investment Rationale:** The filing details a significant strategic investment by ADIA-affiliated entities, indicating a strong positive view of Senior Credit Investments, LLC's prospects by the Reporting Persons.
+*   **Considerations for Future Actions:** Reporting Persons will consider factors such as current/future trading prices, Issuer's financial condition, alternative investments, and general economic/market conditions for their ongoing investment decisions.
+*   *Note: The document is a regulatory filing focused on beneficial ownership and investment terms; it does not contain direct quotes or language indicative of broader market sentiment or explicit operational risk factors from the Issuer's perspective.*

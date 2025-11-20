@@ -1,0 +1,116 @@
+Here is the structured list of key financial data points extracted from the provided text:
+
+**Report Name:**
+*   2023 REVIEW
+
+**Financial Figures:**
+*   **MSCI World Index Performance (2023):** Rose 24%
+*   **ADIA Total Portfolio Internal Management (2023):** 64% (vs. 55% in 2022)
+*   **ADIA Private Equity Allocation (2023):** 12%-17% of total portfolio (vs. 10%-15% in 2022)
+*   **ADIA 20-year Annualised Rate of Return (as at Dec 31, 2023):** 6.4% (vs. 7.1% in 2022)
+*   **ADIA 30-year Annualised Rate of Return (as at Dec 31, 2023):** 6.8% (vs. 7.0% in 2022)
+*   **Renewable Energy Projects Supported by ADIA Investments (Operating, end of 2023):** c.23 GW
+*   **Renewable Energy Projects Supported by ADIA Investments (Under Construction/Development, end of 2023):** c.29 GW
+*   **ADIA Private Equity Department Direct Investments (> $150M, 2023):** >20 deals (broadly in line with 2022)
+*   **ADIA Employees (2023):** 1,310 from 65 countries
+*   *Note: Specific figures for Revenue, Net Income, EPS, operating margins, CAPEX, cash on hand, and debt levels for ADIA itself are not provided in the text, as this is a strategic review of a sovereign wealth fund's activities and portfolio rather than corporate financial statements.*
+
+**Strategic Decisions:**
+*   **Investment Philosophy Shift:** Emphasizing total returns at a portfolio level over individual asset class outperformance.
+*   **Increased Private Assets Exposure:** Steadily increasing total portfolio exposure to private assets where ADIA holds competitive advantages.
+*   **Increased Internal Management:** Growing internal management capabilities, especially for indexed equity exposures through the Core Portfolio Department.
+*   **External Manager Relationships:** Continuing to expand and deepen relationships with leading external managers.
+*   **Energy Transition Investment:** Actively integrating climate considerations into investment strategy; committed to global platforms for dialogue and cooperation.
+*   **Specific Green Financing:** Agreed $100 million repo transaction with Liquidity and Sustainability Facility (LSF) and African Export-Import Bank (Afreximbank) to support African Sovereign Eurobonds and SDG-related investments.
+*   **Global Engagement:** Participated in UNCTAD forum ("Investing in Sustainable Development") and co-Chaired a working group at the "Summit for a New Global Financing Pact" to increase sustainable infrastructure investments in emerging/developing markets.
+*   **Systematic Investment Approach:** Accelerated adoption of a systematic, science-based approach to investing, leveraging the Quantitative Research & Development (QRD) team.
+*   **Digital Capabilities Enhancement:** Significantly deepened data analytics and quantitative investment capabilities across the organization.
+*   **R&D Initiative (ADIA Lab):** Established and supported ADIA Lab, an independent research institution focused on data and computational sciences.
+*   **ADIA Lab European Expansion:** Agreement to establish European headquarters in Granada, Spain, launching five research programs with Spanish universities.
+*   **Talent Development Partnerships:** Partnered with Khalifa University for a Master’s in computational data science and Sorbonne University for a certificate in applied mathematics for finance, targeting UAE National talent.
+*   **Equities Department Strategy:** Concentrated active management capabilities in areas with structural advantages; allocated additional capital to shorter-horizon, high-turnover, high-conviction, and long-short strategies.
+*   **Alternative Investments Platform:** Launched a managed account platform and onboarded first phase of existing managers for greater cash efficiency and investment flexibility.
+*   **Private Equity Investment Shift:** New capital skewed more to direct investments (including large take-privates) relative to funds; increased allocation to platform opportunities; continued focus on secondaries.
+*   **Key Private Equity Investments (2023):**
+    *   Anchored investments in direct lending BDCs (e.g., Jefferies Credit Partners, Overland Advisors).
+    *   Minority investments in take-private of Cvent (event management software) and TeamSystem (accounting/business management software).
+    *   Investments in Corient (U.S. wealth management) and Fullsteam (payments, fintech, software for SMBs).
+    *   Investment in take-private of Dechra (specialty pharmaceuticals, animal health).
+    *   Invested in INNIO (energy solution provider) alongside Advent International.
+    *   Partnered with Apollo in take-private of Univar Solutions (chemical distributor).
+    *   Acquired stake in Lenskart and made follow-on investment in Reliance Retail (India consumer sector).
+*   **Real Estate Investment Strategy:** Capitalized on mandate flexibility, including deals in listed real estate securities (e.g., privatization of a U.S.-based industrial REIT).
+*   **Real Estate Private Credit Expansion:** Expanded private credit exposure and platforms in the U.S., Europe, Australia, and India.
+*   **Real Estate Hospitality Acquisitions:** Investments in a 24-hotel Spanish portfolio and a portfolio of 27 resort hotels in Japan.
+*   **Real Estate Residential Platforms:** Continued building U.S. student housing platform and grew exposure to European residential markets (U.K., Netherlands).
+*   **Infrastructure Portfolio Rebalancing:** Crystalized gains in listed infrastructure to redirect capital to private core infrastructure deals.
+*   **Infrastructure Private Credit:** Tactically redeployed capital into private credit to de-risk and reduce portfolio volatility.
+
+**Guidance & Outlook:**
+*   **2024 Inflation Outlook:** Expectations for further deceleration in developed markets, but structural factors may keep price pressures elevated compared to post-GFC decade.
+*   **2024 U.S. Corporate Profits Outlook:** Slowing demand and delayed impact of higher material costs may pose challenges.
+*   **2024 U.S. Equities Outlook:** May struggle to repeat 2023 performance given elevated P/E multiples and lack of new profit drivers.
+*   **2024 Political Outlook:** Major election year globally (over 2 billion voters in 60+ countries) will be a significant theme, with potential implications for domestic and international policy.
+*   **Technology Outlook:** Will continue to rise globally, creating new opportunities but also making markets more efficient and returns harder to achieve for some.
+*   **ADIA Strategic Positioning:** Positioning to capitalize on interconnected global transitions (technological, economic, energy-related) with a long-term focus.
+*   **Equities Department Future Strategy:** Exploring new, highly targeted public equity strategies in 2024.
+*   **Equities Market Outlook:** Increased dispersion in valuations and volatility should create opportunities for active managers; sustainability of 2023 rebound hinges on central bank policies and economic recovery.
+*   **Fixed Income Market Outlook (2024):** Politics expected to be a key driver; monetary policy normalization likely to continue as inflation cools, but speed/extent of loosening difficult to predict.
+*   **Fixed Income Department Future Strategy (2024):** Continue to diversify sources of return to generate absolute returns across market conditions.
+*   **Alternative Investments Department Future Strategy:** Maintain focus on liquid strategies with low beta; continue to seek best-in-class talent and long-term partnerships.
+*   **Private Equity Department Future Focus:** Tracking trends like AI, digitalization, energy transition, capital solutions; will continue flexible investing across capital structures.
+*   **Real Estate Market Outlook (2024):** Optimism for a more favorable year with hopes for monetary policy loosening, leading to stable pricing and increased transactions.
+*   **Real Estate Department Future Strategy:** Emphasize adaptability, sustainability, and forward-looking approach; prioritize data analytics development.
+*   **Real Estate Department Recruitment:** Targeted recruitment expected to continue in 2024.
+*   **Infrastructure Market Outlook:** Transaction activity likely subdued until interest rates stabilize and bid-ask spreads narrow; dealmaking expected to pick up once adjustments occur.
+*   **Infrastructure Department Future Strategy:** Well-positioned to capitalize on mega-trends (economic development, demographic growth); committed to supporting existing asset growth and seeking new, large-scale acquisitions/platforms.
+*   **Infrastructure Department Thematic Focus:** Continued exploration of global energy transition and digitalization opportunities, including AI's impact on physical/digital assets and new investment opportunities.
+
+**Key Names/Dates/Events:**
+*   **Key Dates:**
+    *   **2023:** Full year under review.
+    *   **December 31, 2023:** Date for annualised rates of return calculation.
+    *   **First half of 2023:** Interest rates climbed steadily.
+    *   **Mid-year 2023:** Inflation peaked, rate rises deemed unlikely.
+    *   **March 2023:** Regional banking crisis.
+    *   **November 2023:** UAE hosted COP28; ADIA Lab Symposium held.
+    *   **2024:** Global election year (60+ countries), market outlook.
+    *   **1976:** ADIA inception.
+*   **Key Names:**
+    *   **H.H. Sheikh Tahnoun bin Zayed Al Nahyan:** Chairman, Board of Directors.
+    *   **H.H. Sheikh Hamed bin Zayed Al Nahyan:** Managing Director, Board Member, Chairman – Investment Committee.
+    *   **H.H. Sheikh Khaled bin Mohamed bin Zayed Al Nahyan:** Board Member.
+    *   **H.H. Sheikh Mansour bin Zayed Al Nahyan:** Board Member.
+    *   **H.E. Khalil Mohammed Sharif Foulathi:** Board Member, Senior Deputy Chairman – Investment Committee.
+    *   **Pritesh Patel:** Head of Americas, Real Estate Department (appointed 2023).
+    *   **ADIA Investment Committee Members:** (Listed in full in text on p.30-31)
+*   **Key Events/Transactions:**
+    *   **COP28 Climate Change Conference:** Hosted by UAE in November 2023.
+    *   **ADIA Energy Transition Summit:** Held in Abu Dhabi.
+    *   **UNCTAD Forum (Abu Dhabi):** "Investing in Sustainable Development."
+    *   **“Summit for a New Global Financing Pact” (Paris):** ADIA co-chaired a working group.
+    *   **ADIA Lab Establishment:** First full year of operation in 2023.
+    *   **ADIA Lab Symposium:** Inaugural event in Abu Dhabi in November.
+    *   **ADIA Lab Best Paper Award:** Inaugural award in 2023 (focused on causal inference).
+    *   **ADIA Lab European Headquarters:** Agreement to establish in Granada, Spain.
+    *   **Private Equity Take-Private Transactions (ADIA PED investments):** Cvent, TeamSystem, Dechra, Univar Solutions.
+    *   **Real Estate Privatization:** Investment in a U.S.-based industrial REIT.
+
+**Market Sentiment:**
+*   **Early 2023:** Widespread fears of recession due to steadily climbing interest rates; cautious/negative outlook.
+*   **Mid-2023:** Shift to cautious optimism as inflation peaked and further rate rises seemed unlikely; U.S. growth and employment remained robust.
+*   **Late 2023:** Sharp rally in risk assets, surge in risk appetite, strong gains in equity markets (MSCI World +24%) and fixed income as rate cuts were anticipated.
+*   **Artificial Intelligence Impact:** Transformative potential came into sharp focus, propelling some technology companies to new record highs.
+*   **Private Assets:** More nuanced picture; high interest rates complicated deal economics, leading to market dislocations.
+*   **2024 Economic Outlook:** Expectations for further inflation deceleration, but price pressures may remain elevated due to structural factors.
+*   **U.S. Equities (2024):** May struggle to repeat 2023 performance due to slowing demand and elevated valuations.
+*   **Geopolitical Risk:** "An unpredictable political outlook often has real-world outcomes that eventually cascade down to financial markets."
+*   **Technology Impact on Returns:** Creating increasingly efficient markets (harder to achieve enhanced returns) but also unleashing innovation (deepening opportunity set).
+*   **Small Cap Equities:** Underperformed large caps in developed markets, but outperformed in emerging markets (2023).
+*   **Defensive Stocks (e.g., Utilities):** Lagged in 2023 as risk appetite grew.
+*   **Fixed Income Markets:** Seesawed due to fluctuating expectations; biggest quarterly bond rally in over 20 years by year-end.
+*   **Emerging Markets:** Posted partial recovery reversing 2022 losses, but outflows persisted due to China uncertainties.
+*   **Credit Markets:** Experienced ups and downs; regional banking crisis sparked concerns, but Fed liquidity measures and later pivot fueled a rally.
+*   **Real Estate Market:** Challenging environment with declining asset values and slowdown in transaction activity due to pricing standoff.
+*   **Real Estate Outlook (2024):** Growing optimism for a more favorable year with hopes for monetary policy loosening.
+*   **Infrastructure Market:** Global slowdown in 2023 due to tighter monetary policy, leading to subdued dealmaking and fundraising.

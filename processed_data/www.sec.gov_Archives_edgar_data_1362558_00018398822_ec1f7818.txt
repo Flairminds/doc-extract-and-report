@@ -1,0 +1,36 @@
+Here is the structured list of key data points extracted from the provided text:
+
+*   **Report Name:**
+    *   Amendment No. 2 to Schedule 13D for Alight, Inc.
+
+*   **Financial Figures:**
+    *   **Class A Common Stock Outstanding:** 478,210,719 shares (as of Prospectus Supplement dated March 1, 2023)
+    *   **Beneficial Ownership (ADIA & Platinum Falcon):** 19,216,283 shares (3.9% of Class A Common Stock outstanding)
+    *   **Shares Sold by Platinum Falcon in Public Offering:** 7,479,419 shares at $8.7075 per share
+    *   **Option Shares Sold by Platinum Falcon:** 1,121,913 shares at $8.7075 per share
+    *   **Shares Repurchased by Alight, Inc.:** 186,731 shares from Platinum Falcon at $8.7075 per share
+    *   **Note:** Explicit Revenue, Net Income, EPS, operating margins, CAPEX, cash on hand, and debt levels are not disclosed in this filing.
+
+*   **Strategic Decisions:**
+    *   **Public Offering:** Platinum Falcon sold Class A Common Stock (including option shares) to underwriters in a public offering.
+    *   **Share Repurchase:** Alight, Inc. repurchased shares of Class A Common Stock from Platinum Falcon.
+    *   **Lock-up Agreement:** Platinum Falcon entered into a 60-day lock-up agreement, restricting further dispositions of Class A Common Stock following the Public Offering.
+
+*   **Guidance & Outlook:**
+    *   **Share Vesting Condition (Class B-1 Common Stock):** Conversion to Class A Common Stock if Volume-Weighted Average Price (VWAP) equals or exceeds $12.50 per share for 20+ trading days within 30-day period.
+    *   **Share Vesting Condition (Class B-2 Common Stock):** Conversion to Class A Common Stock if VWAP equals or exceeds $15.00 per share for 20+ trading days within 30-day period.
+    *   **Note:** No explicit company-issued financial guidance or forecasts were provided.
+
+*   **Key Names/Dates/Events:**
+    *   **Issuer:** Alight, Inc.
+    *   **Reporting Persons:** Abu Dhabi Investment Authority (ADIA), Platinum Falcon B 2018 RSC Limited
+    *   **Date of Event Requiring Filing:** March 6, 2023
+    *   **Underwriting Agreement Date:** March 1, 2023
+    *   **Lock-up Agreement Date:** March 1, 2023
+    *   **Share Repurchase Agreement Date:** February 28, 2023
+    *   **Public Offering & Sales Closing Date:** March 6, 2023
+    *   **Underwriters:** J.P. Morgan Securities LLC, BofA Securities, Inc.
+    *   **Event:** Reporting Persons ceased to be beneficial owners of more than five percent of Class A Common Stock due to described transactions.
+
+*   **Market Sentiment:**
+    *   **Note:** The filing is a factual statement of beneficial ownership changes and does not contain direct quotes or language indicating market outlook or operational risk factors. The VWAP-based vesting conditions for Class B-1 and B-2 stock imply potential future share price targets for conversion, but this is not direct market sentiment.

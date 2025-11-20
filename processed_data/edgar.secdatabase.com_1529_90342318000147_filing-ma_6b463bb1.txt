@@ -1,0 +1,41 @@
+Here is a structured list of key data points extracted from the provided text:
+
+*   **Report Name:**
+    *   Schedule 13G filing for Athene Holding Ltd.
+
+*   **Financial Figures:**
+    *   *Note: The document (Schedule 13G) does not contain traditional financial performance metrics such as Revenue, Net Income, EPS, operating margins, CAPEX, cash on hand, or debt levels for the issuer.*
+    *   **Beneficial Ownership (Abu Dhabi Investment Authority - ADIA):**
+        *   Sole Dispositive Power: 28,585 shares
+        *   Shared Dispositive Power: 10,320,544 shares
+        *   Aggregate Amount Beneficially Owned: 10,349,129 shares
+        *   Percent of Class A Common Stock: 5.5%
+    *   **Beneficial Ownership (Procific):**
+        *   Shared Dispositive Power: 10,320,544 shares
+        *   Aggregate Amount Beneficially Owned: 10,320,544 shares
+        *   Percent of Class A Common Stock: 5.4%
+    *   **Basis for Percentage Calculation (as of December 31, 2017):**
+        *   Total Class A Common Stock (including convertible Class B): 189,871,205 shares (142,449,265 outstanding Class A + 47,421,940 Class B convertible to Class A)
+
+*   **Strategic Decisions:**
+    *   *Note: The document does not disclose strategic decisions made by Athene Holding Ltd. or the reporting persons regarding mergers, acquisitions, divestitures, share repurchases, dividend policy changes, or R&D initiatives.*
+    *   **Reporting Persons' Intent:** Securities were acquired and are held in the ordinary course of business, not for the purpose or with the effect of changing or influencing control of the issuer.
+
+*   **Guidance & Outlook:**
+    *   *Note: The document does not contain future projections, forecasts, or revisions to previous guidance.*
+
+*   **Key Names/Dates/Events:**
+    *   **Issuer:** Athene Holding Ltd.
+    *   **Issuer Address:** 96 Pitts Bay Road, Pembroke, HM08, Bermuda
+    *   **Security Class:** Class A Common Stock, par value $0.001 per share
+    *   **CUSIP Number:** G0684D107
+    *   **Date of Event Requiring Filing:** March 5, 2018
+    *   **Filing Date (Signature Date):** March 7, 2018
+    *   **Reporting Persons:**
+        *   Abu Dhabi Investment Authority (ADIA) - Public institution of the Emirate of Abu Dhabi.
+        *   Procific - Company organized under the laws of the Cayman Islands, British West Indies (wholly owned subsidiary of ADIA).
+    *   **Referenced Filing:** Issuer’s Annual Report on Form 10-K filed with SEC on February 26, 2018 (data as of December 31, 2017).
+
+*   **Market Sentiment:**
+    *   *Note: The document, being a regulatory filing of beneficial ownership, does not contain explicit market outlook, operational risk factors, or sentiment-indicating language from the reporting persons or the issuer beyond the declaration of passive investment intent.*
+    *   **Reporting Person Stance:** Shares "were acquired and are held in the ordinary course of business and were not acquired and are not held for the purpose of or with the effect of changing or influencing the control of the issuer."

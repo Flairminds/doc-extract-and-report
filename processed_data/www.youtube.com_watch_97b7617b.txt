@@ -1,0 +1,39 @@
+*   **Report Name:** Interview with Alex Lipton, ADIA Global Head of Quantitative Research and Development, at Quantmines International
+
+*   **Financial Figures:**
+    *   *No specific financial figures (Revenue, Net Income, EPS, operating margins, CAPEX, cash on hand, debt levels) are reported in the transcript.*
+
+*   **Strategic Decisions:**
+    *   **Abu Dhabi Investment Authority (ADIA):** "A couple of years back," ADIA made a strategic decision to emphasize analytical and quantitative aspects of its investment process. This led to the formation and expansion of a "Q team" which is now an important part of the strategy and planning department.
+
+*   **Guidance & Outlook:**
+    *   **Quant Profession Evolution:** The direction of the quant profession has reoriented from a sell-side emphasis on derivatives and risk management to a buy-side focus on "scientific investing."
+    *   **Distributed Ledger Technology (DLT) in Finance:** Alex Lipton is personally excited about the application of DLT, including decentralized finance and Central Bank Digital Currencies (CBDCs). He believes these applications will become "of a great import for the profession" in the long run, despite current "turbulent times" in this area.
+
+*   **Key Names/Dates/Events:**
+    *   **Individuals:**
+        *   **Alex Lipton:** Global Head of Quantitative Research and Development at Abu Dhabi Investment Authority (ADIA).
+        *   **Joanna Simpson:** Interviewer, host at Quantmines International.
+        *   **Marcus Lopez De Prado:** Colleague of Alex Lipton at ADIA, co-author, recipient of "buy side Quant of the Year award" (last year).
+    *   **Organizations:**
+        *   Quantmines International (Conference host)
+        *   Abu Dhabi Investment Authority (ADIA)
+        *   Moscow State University
+        *   University of Illinois
+        *   US government at Los Alamos National Laboratories
+        *   Bankers Trust
+        *   Citadel (hedge fund)
+        *   Merrill Lynch
+        *   Bank of America
+        *   Silo (company co-founded by Lipton, focused on payments)
+    *   **Key Dates:**
+        *   **1997:** Alex Lipton switched from academia/government to banking.
+        *   **2022:** Alex Lipton joined ADIA.
+        *   **"A couple of years back":** ADIA initiated its strategic focus on quantitative investment.
+        *   **"Last year":** Marcus Lopez De Prado received the "buy side Quant of the Year award."
+    *   **Key Event:**
+        *   Quantmines International conference in Barcelona.
+
+*   **Market Sentiment:**
+    *   "We're going through very very turbulent times in this particular area [Distributed Ledger Technology]." (Indicates current volatility and potential risks in the DLT space).
+    *   "But I think that in the long run... some of the applications of this technology... would become of a great import for the profession." (Expresses long-term optimism and belief in the significant future impact of DLT).

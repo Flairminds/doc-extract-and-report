@@ -1,0 +1,39 @@
+Here is a structured list of key data points extracted from the provided text:
+
+*   **Report Name:** ADIA & GIC Investment in Vantage Data Centers APAC Platform & Yondr Acquisition
+
+*   **Financial Figures:**
+    *   **Investment Amount:** $1.6 billion (from ADIA and GIC into Vantage Data Centers' Asia-Pacific platform)
+    *   **Acquired Campus Capacity:** 300MW+ (Yondr Group's Johor, Malaysia hyperscale data center campus)
+    *   **Vantage APAC Total Capacity (Post-Acquisition):** 1GW
+
+*   **Strategic Decisions:**
+    *   **Investment:** ADIA and GIC made a $1.6 billion investment into Vantage Data Centers' Asia-Pacific platform.
+    *   **Acquisition:** Vantage Data Centers announced the acquisition of Yondr Group’s 300MW+ hyperscale data center campus in Johor, Malaysia.
+    *   **Strategic Alignment (ADIA):** Investment aligns with ADIA's strategy of investing in infrastructure that enables digitalization.
+    *   **Growth Initiative:** Additional capital from the investment is earmarked for further growth of Vantage’s APAC platform.
+
+*   **Guidance & Outlook:**
+    *   **Future Growth:** The investment will support the acquisition of Yondr's Johor campus and further growth of Vantage's APAC platform.
+    *   **Market Positioning:** Vantage expects to be positioned as one of the largest providers of sustainable AI and cloud digital infrastructure in the APAC region.
+    *   **Closing Timeline:** The investment and Johor campus acquisition are expected to close in Q4 2025, subject to customary closing conditions.
+
+*   **Key Names/Dates/Events:**
+    *   **Announcement Date:** 11 September 2025
+    *   **Investing Entities:** Abu Dhabi Investment Authority (ADIA), GIC
+    *   **Investee/Acquirer:** Vantage Data Centers
+    *   **Acquired Entity:** Yondr Group (specifically its Johor, Malaysia data center campus)
+    *   **Related Party:** DigitalBridge Group, Inc. (NYSE: DBRG) (manages investment vehicles, one of Vantage’s largest investors, recently acquired Yondr’s portfolio)
+    *   **Executives Quoted:**
+        *   Khadem AlRemeithi (Executive Director, Infrastructure Department at ADIA)
+        *   Jeremy Deutsch (President, Vantage Data Centers, APAC)
+        *   Boon Chin Hau (Chief Investment Officer, Infrastructure at GIC)
+        *   Jon Mauck (Senior Managing Director and Head of Data Centers at DigitalBridge)
+    *   **Expected Closing Date:** Fourth Quarter of 2025
+
+*   **Market Sentiment:**
+    *   **Market Opportunity:** "growing opportunity in the APAC region for digital infrastructure driven by accelerating AI demand."
+    *   **Demand Drivers:** "advances in AI and cloud computing are driving regional demand for data center capacity."
+    *   **Company Positioning:** Vantage is "well-positioned to meet the growing demand for data center capacity in the Asia-Pacific region."
+    *   **Growth Trajectory:** "pivotal milestone in our APAC growth journey," "accelerates its expansion across Asia-Pacific."
+    *   **Investor Confidence:** "underscores confidence in Vantage’s ability to execute at scale in high-demand markets."

@@ -1,0 +1,28 @@
+Here's a structured list of key data points extracted from the provided text:
+
+*   **Report Name:**
+    *   Statement of Changes in Beneficial Ownership (FORM 4)
+
+*   **Financial Figures (Transaction-Specific):**
+    *   Securities Acquired: 1,226,521.435 Common Shares of Beneficial Interest
+    *   Acquisition Price per Share: $24.7365
+    *   Approximate Total Transaction Value: ~$30,342,752.61
+    *   Post-Transaction Beneficial Ownership: 11,615,772.799 Common Shares of Beneficial Interest
+
+*   **Strategic Decisions:**
+    *   Abu Dhabi Investment Authority (ADIA), through its subsidiaries, acquired additional common shares of Overland Advantage, increasing its beneficial ownership. This represents a strategic investment decision by ADIA.
+
+*   **Guidance & Outlook:**
+    *   No specific guidance, future projections, or outlook information is provided in this filing.
+
+*   **Key Names/Dates/Events:**
+    *   Issuer: Overland Advantage (Ticker: NONE)
+    *   Reporting Person (Lead): Abu Dhabi Investment Authority (ADIA)
+    *   Reporting Persons (Indirect Ownership): Platinum International Investment Holdings RSC Limited, Platinum Falcon B 2018 RSC Limited
+    *   Relationship to Issuer: 10% Owner (by ADIA and related entities)
+    *   Transaction Date: May 2, 2025
+    *   Filing Date: May 6, 2025
+    *   Event: Purchase of common shares by a significant owner (10% owner).
+
+*   **Market Sentiment:**
+    *   No direct quotes or language indicating market outlook or operational risk factors are present in this FORM 4 filing.

@@ -1,0 +1,50 @@
+Here's a structured list of key data points extracted from the provided text:
+
+**Report Name:**
+*   Alight, Inc. - Schedule 13D/A (Amendment No. 1)
+
+**Financial Figures:**
+*   **Issuer Class A Common Stock Par Value:** $0.0001 per share
+*   **Total Class A Common Stock Outstanding (as of Nov 14, 2022):** 464,365,807 shares
+*   **Beneficial Ownership (Abu Dhabi Investment Authority & Platinum Falcon B 2018 RSC Limited):**
+    *   Shares: 29,955,499
+    *   Percentage of Class: 6.5%
+*   **Shares Sold by Platinum Falcon in Public Offering:** 3,251,922 shares
+*   **Sale Price per Share:** $7.46
+*   **Option Shares Sold by Platinum Falcon:** 487,788 shares
+*   **Option Shares Sale Price per Share:** $7.46
+*   **Unvested Class B-1 Common Stock Held by Platinum Falcon:** 1,088,850 shares (vests if VWAP of Class A Common Stock equals or exceeds $12.50 for 20+ trading days within 30-day period)
+*   **Unvested Class B-2 Common Stock Held by Platinum Falcon:** 1,088,850 shares (vests if VWAP of Class A Common Stock equals or exceeds $15.00 for 20+ trading days within 30-day period)
+*   **Other Unvested Shares Held by Platinum Falcon:**
+    *   Class Z-A common stock: 1,203,710 shares
+    *   Class Z-B-1 common stock: 65,442 shares
+    *   Class Z-B-2 common stock: 65,442 shares
+
+**Strategic Decisions:**
+*   **Public Offering:** Alight, Inc. conducted a public offering of Class A Common Stock.
+*   **Divestiture (Selling Stockholder):** Platinum Falcon B 2018 RSC Limited sold 3,251,922 Class A Common Stock shares, plus an additional 487,788 option shares, in the Public Offering.
+*   **Lock-up Agreement:** Platinum Falcon B 2018 RSC Limited entered into a lock-up agreement on November 14, 2022, restricting further sales or hedging transactions for 75 days following the final prospectus date of the Public Offering.
+
+**Guidance & Outlook:**
+*   None explicitly identified. The document primarily focuses on ownership changes and related transactions, not future company projections or forecasts.
+
+**Key Names/Dates/Events:**
+*   **Issuer:** Alight, Inc.
+*   **Principal Executive Offices:** 4 Overlook Point, Lincolnshire, Illinois 60069
+*   **CUSIP Number:** 0001844744
+*   **Filing Date of Event:** November 17, 2022
+*   **Reporting Persons:**
+    *   Abu Dhabi Investment Authority (ADIA)
+    *   Platinum Falcon B 2018 RSC Limited (indirect wholly owned subsidiary of ADIA)
+*   **Authorized Notifier:** Turner Herbert, 211 Corniche, PO Box 3600, Abu Dhabi, United Arab Emirates.
+*   **Underwriting Agreement Date:** November 14, 2022
+*   **Lock-up Agreement Date:** November 14, 2022
+*   **Shares Sale Date:** November 17, 2022
+*   **Underwriters' Representatives:** J.P. Morgan Securities LLC, Credit Suisse Securities (USA) LLC
+*   **Signatories (ADIA):** Hamad Shahwan AlDhaheri (Authorized Signatory), Saif Surour AlMashghouni (Authorized Signatory)
+*   **Signatories (Platinum Falcon):** Sultan Ahmed Al Junaibi (Authorized Signatory), Ahmed Salem AlNeyadi (Authorized Signatory), Mohamed Hamad AlMazrouei (Director), Mubarak Awad Alameri (Director)
+*   **Lock-up Period:** Commenced November 14, 2022, continues until and includes 75 days after the date of the final prospectus for the Public Offering.
+*   **Lock-up Agreement Termination Condition:** Underwriting Agreement not effective by December 31, 2022, or terminated prior to closing, or Company notifies intent not to proceed with Public Offering.
+
+**Market Sentiment:**
+*   None explicitly identified by direct quotes or language indicating market outlook or operational risk factors from the company or reporting entities. The document is a factual disclosure of an ownership change and related agreements.

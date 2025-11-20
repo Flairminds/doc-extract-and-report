@@ -1,0 +1,39 @@
+Here is the structured list of key data points extracted from the provided text:
+
+*   **Report Name:** Playa Hotels & Resorts N.V. Schedule 13G/A Filing (Amendment No. 1) - Beneficial Ownership by Abu Dhabi Investment Authority
+*   **Financial Figures:**
+    *   **Issuer:** Playa Hotels & Resorts N.V.
+    *   **Class of Securities:** Ordinary Shares, par value €0.10 per share
+    *   **CUSIP Number:** N70544106
+    *   **Reporting Person (1):** Abu Dhabi Investment Authority (ADIA)
+        *   Aggregate Amount Beneficially Owned: 118,319 Ordinary Shares (issuable upon exercise of earnout warrants)
+        *   Percent of Class Represented: 0.1%
+        *   Sole Voting Power: 0 shares
+        *   Shared Voting Power: 118,319 shares
+        *   Sole Dispositive Power: 0 shares
+        *   Shared Dispositive Power: 118,319 shares
+    *   **Reporting Person (2):** PHR Investments Sarl (wholly owned subsidiary of ADIA)
+        *   Aggregate Amount Beneficially Owned: 118,319 Ordinary Shares (issuable upon exercise of earnout warrants)
+        *   Percent of Class Represented: 0.1%
+        *   Sole Voting Power: 0 shares
+        *   Shared Voting Power: 118,319 shares
+        *   Sole Dispositive Power: 0 shares
+        *   Shared Dispositive Power: 118,319 shares
+    *   **Total Ordinary Shares Outstanding (for calculation):** 110,423,383 (includes 110,305,064 outstanding as of Nov 7, 2017, plus 118,319 earnout warrants)
+    *   *Note: Revenue, Net Income, EPS, operating margins, CAPEX, cash on hand, and debt levels are not disclosed in this filing.*
+*   **Strategic Decisions:**
+    *   *No strategic decisions (mergers, acquisitions, divestitures, share repurchases, dividend policy changes, R&D initiatives) are mentioned in this filing.*
+*   **Guidance & Outlook:**
+    *   *No future projections, forecasts, or revisions to guidance are mentioned in this filing.*
+*   **Key Names/Dates/Events:**
+    *   **Issuer:** Playa Hotels & Resorts N.V.
+    *   **Reporting Persons:** Abu Dhabi Investment Authority, PHR Investments Sarl
+    *   **Date of Event Requiring Filing:** January 17, 2018
+    *   **Filing/Signature Date:** January 24, 2018
+    *   **Reference Date (Issuer's 10-Q):** November 7, 2017
+    *   **Signatories (ADIA):** Khadem AlRemeithi (Authorised Signatory), Salem AlDarmaki (Authorised Signatory)
+    *   **Signatories (PHR Investments Sarl):** Sultan Ali Ahmed Hamad AlDhaheri (Manager), Frank Veenstra (Manager)
+    *   **Event:** Filing of Schedule 13G/A Amendment No. 1.
+    *   **Key Event:** Reporting Person(s) ceased to be the beneficial owner of more than five percent of the class of securities.
+*   **Market Sentiment:**
+    *   *No direct quotes or language indicating market outlook or operational risk factors are present. The certification statement confirms the securities were not acquired or held for the purpose of changing or influencing control.*

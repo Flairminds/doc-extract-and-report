@@ -1,0 +1,83 @@
+  
+**FORM 4** | ☐ |  Check this box if no longer subject to Section 16. Form 4 or Form 5 obligations may continue. _See_ Instruction 1(b).   
+---|---  
+|  **UNITED STATES SECURITIES AND EXCHANGE COMMISSION  
+Washington, D.C. 20549  
+  
+****STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP**  
+  
+Filed pursuant to Section 16(a) of the Securities Exchange Act of 1934, Section 17(a) of the Public Utility Holding Company Act of 1935 or Section 30(h) of the Investment Company Act of 1940  |  |  | OMB APPROVAL  
+---  
+| OMB Number: | 3235-0287  
+---|---  
+Expires: | 02/28/2011  
+Estimated average burden  
+hours per response | 0.5  
+  
+|  |  1. Name and Address of Reporting Person [*](http://edgar.secdatabase.com/2546/90342314000498/filing-main.htm#*)  
+---  
+**[Abu Dhabi Investment Authority](http://www.secdatabase.com/CIK/0001362558)**  
+2. Issuer Name **and** Ticker or Trading Symbol   
+**[General Growth Properties, Inc.](http://www.secdatabase.com/CIK/0001496048)** [GGP]  |  5. Relationship of Reporting Person(s) to Issuer  
+(Check all applicable) |  _____ Director  |  __X__ 10% Owner   
+---|---  
+_____ Officer (give title below)  |  _____ Other (specify below)   
+| (Last) | (First) | (Middle)  
+---|---|---  
+  
+211 CORNICHE STREET,  3. Date of Earliest Transaction (Month/Day/Year)   
+08/13/2014  
+| (Street)  
+---  
+  
+ABU DHABI, PO BOX 3600, C0  (City) | (State) | (Zip)  
+---|---|---  
+4. If Amendment, Date Original Filed(Month/Day/Year)  
+|  6. Individual or Joint/Group Filing(Check applicable line) ______ Form Filed by One Reporting Person  
+__X__ Form Filed by More than One Reporting Person   
+**Table I - Non-Derivative Securities Acquired, Disposed of, or Beneficially Owned**  
+| 1.Title of Security (Instr. 3) | 2. Transaction Date (Month/Day/Year) | 2A. Deemed Execution Date, if any (Month/Day/Year) | 3. Transaction Code (Instr. 8) | 4. Securities Acquired (A) or Disposed of (D) (Instr. 3, 4 and 5) |  5. Amount of Securities Beneficially Owned Following Reported Transaction(s)  
+(Instr. 3 and 4)  | 6. Ownership Form: Direct (D) or Indirect (I) (Instr. 4) | 7. Nature of Indirect Beneficial Ownership (Instr. 4)  
+---|---|---|---|---|---|---|---  
+Code | V | Amount | (A) or (D) | Price  
+Common Stock | 08/13/2014 |  | [S](http://document.secdatabase.com/Form_4) |  | 300 | D |  $24.07 | 38,549,457 | D ([1](http://edgar.secdatabase.com/2546/90342314000498/filing-main.htm#F1 "Revere Holdings Limited \("Revere"\) directly holds 29,721,074 shares of common stock, par value $0.01 per share \(the "Common Stock"\), of General Growth Properties, Inc. \(the "Issuer"\) and 5,549,327 warrants representing the right to acquire 6,430,560 shares of Common Stock \(collectively, the "Revere Shares"\). The Abu Dhabi Investment Authority \("ADIA" and, together with Revere, the "Reporting Persons"\) is the sole owner of Revere and therefore may also be deemed to beneficially own the Revere Shares. In addition, ADIA directly holds 328,148 shares of Common Stock \(the "ADIA Shares"\) and may be deemed to beneficially own an aggregate of 2,069,675 additional shares of Common Stock that have been purchased for the account of ADIA by various external investment managers \(collectively, the "Managed Shares"\)."))  ([2](http://edgar.secdatabase.com/2546/90342314000498/filing-main.htm#F2 "Because of the relationship between Revere and ADIA, Revere may also be deemed to have beneficial ownership of the ADIA Shares and the Managed Shares. Each Reporting Person disclaims beneficial ownership of the securities reported herein, except to the extent of such Reporting Person's pecuniary interest therein, if any."))  ([3](http://edgar.secdatabase.com/2546/90342314000498/filing-main.htm#F3 "Pursuant to Rule 16a-1\(a\)\(4\) under the Securities Exchange Act of 1934, as amended \(the "Exchange Act"\), this filing shall not be deemed an admission that the Reporting Persons are, for purposes of Section 16 of the Exchange Act or otherwise, the beneficial owners of any equity securities in excess of their respective pecuniary interests."))  |   
+  
+  
+**Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned  
+(_e.g._ , puts, calls, warrants, options, convertible securities) ** 1. Title of Derivative Security  
+(Instr. 3)  | 2. Conversion or Exercise Price of Derivative Security | 3. Transaction Date (Month/Day/Year) | 3A. Deemed Execution Date, if any (Month/Day/Year) |  4. Transaction Code  
+(Instr. 8)  | 5. Number of Derivative Securities Acquired (A) or Disposed of (D) (Instr. 3, 4, and 5) | 6. Date Exercisable and Expiration Date (Month/Day/Year) | 7. Title and Amount of Securities Underlying Derivative Security (Instr. 3 and 4) | 8. Price of Derivative Security (Instr. 5) |  9. Number of Derivative Securities Beneficially Owned Following Reported Transaction(s) (Instr. 4)  | 10. Ownership Form of Derivative Security: Direct (D) or Indirect (I) (Instr. 4) | 11. Nature of Indirect Beneficial Ownership (Instr. 4)  
+---|---|---|---|---|---|---|---|---|---|---|---  
+Code | V | (A) | (D) | Date Exercisable | Expiration Date | Title | Amount or Number of Shares  
+  
+  
+**Reporting Owners** Reporting Owner Name / Address | Relationships  
+---|---  
+Director | 10% Owner | Officer | Other  
+[Abu Dhabi Investment Authority](http://www.secdatabase.com/CIK/0001362558)  
+211 CORNICHE STREET  
+ABU DHABI, PO BOX 3600, C0  |  |  X |  |   
+[Revere Holdings Ltd](http://www.secdatabase.com/CIK/0001591751)  
+ZEPHYR HOUSE  
+122 MARY STREET, PO BOX 709  
+GRAND CAYMAN, E9 KY1-1107 |  |  X |  |   
+  
+
+**Explanation of Responses:**
+**1.** | Revere Holdings Limited ("Revere") directly holds 29,721,074 shares of common stock, par value $0.01 per share (the "Common Stock"), of General Growth Properties, Inc. (the "Issuer") and 5,549,327 warrants representing the right to acquire 6,430,560 shares of Common Stock (collectively, the "Revere Shares"). The Abu Dhabi Investment Authority ("ADIA" and, together with Revere, the "Reporting Persons") is the sole owner of Revere and therefore may also be deemed to beneficially own the Revere Shares. In addition, ADIA directly holds 328,148 shares of Common Stock (the "ADIA Shares") and may be deemed to beneficially own an aggregate of 2,069,675 additional shares of Common Stock that have been purchased for the account of ADIA by various external investment managers (collectively, the "Managed Shares").  
+---|---  
+**2.** | Because of the relationship between Revere and ADIA, Revere may also be deemed to have beneficial ownership of the ADIA Shares and the Managed Shares. Each Reporting Person disclaims beneficial ownership of the securities reported herein, except to the extent of such Reporting Person's pecuniary interest therein, if any.  
+**3.** | Pursuant to Rule 16a-1(a)(4) under the Securities Exchange Act of 1934, as amended (the "Exchange Act"), this filing shall not be deemed an admission that the Reporting Persons are, for purposes of Section 16 of the Exchange Act or otherwise, the beneficial owners of any equity securities in excess of their respective pecuniary interests.  
+  
+  
+| **Signatures** |   
+---|---|---  
+| _/s/ Mohamed Rashid Obaid Almheiri, Authorized Signatory of Abu Dhabi Investment Authority_ | _08/24/2014_  
+| _/s/ Khaled Mohamed Abul Husain Al Khajeh , Authorized Signatory of Revere Holdings Limited_ | _08/24/2014_  
+| _/s/ Khaled Abdulla Neamat Mohamed AlKhoori, Authorized Signatory of Revere Holdings Limited_ | _08/24/2014_  
+| ** Signature of Reporting Person | Date  
+Reminder: Report on a separate line for each class of securities beneficially owned directly or indirectly.  
+* If the form is filed by more than one reporting person, _see_ Instruction 4 (b)(v).   
+** Intentional misstatements or omissions of facts constitute Federal Criminal Violations _See_ 18 U.S.C. 1001 and 15 U.S.C. 78ff(a).   
+Note: File three copies of this Form, one of which must be manually signed. If space is insufficient, _see_ Instruction 6 for procedure.   
+**Persons who respond to the collection of information contained in this form are not required to respond unless the form displays a currently valid OMB Number.**

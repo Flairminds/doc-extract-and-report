@@ -1,0 +1,35 @@
+Here's a structured list of key data points extracted from the provided text:
+
+**Report Name:**
+*   FORM 4 - Statement of Changes in Beneficial Ownership
+
+**Financial Figures:**
+*   **Security Acquired:** Common Limited Liability Company Units
+*   **Amount Acquired:** 4,135.124 units
+*   **Transaction Price per Unit:** $1,813.7303
+*   **Total Units Beneficially Owned (Post-Transaction):** 97,607.13 units
+
+**Strategic Decisions:**
+*   **Investment:** Acquisition of Common Limited Liability Company Units in Senior Credit Investments, LLC by Abu Dhabi Investment Authority (indirectly through its subsidiaries). This represents an increase in beneficial ownership.
+*   **Ownership Status:** Abu Dhabi Investment Authority and its subsidiaries are classified as 10% owners of the Issuer.
+
+**Guidance & Outlook:**
+*   None explicitly stated in this Form 4 filing.
+
+**Key Names/Dates/Events:**
+*   **Issuer:** Senior Credit Investments, LLC (Ticker: NONE)
+*   **Reporting Persons:**
+    *   Abu Dhabi Investment Authority (ADIA)
+    *   Platinum International Investment Holdings RSC Limited (Platinum Holdings)
+    *   Platinum Falcon B 2018 RSC Limited (Platinum Falcon)
+*   **Transaction Date:** March 5, 2025 (Earliest Transaction Date, and Date of Event Requiring Statement)
+*   **Filing/Signature Date:** March 7, 2025
+*   **Key Individuals (Authorized Signatories):**
+    *   Hamad Shahwan AlDhaheri (for ADIA)
+    *   Saif Surour AlMashghouni (for ADIA)
+    *   Ahmed Salem Abdulla AlNeyadi (for Platinum Holdings & Platinum Falcon)
+    *   Mubarak Awad Qanazel AlAmeri (for Platinum Holdings & Platinum Falcon)
+*   **Event Type:** Insider purchase of non-derivative securities (Common Limited Liability Company Units).
+
+**Market Sentiment:**
+*   None explicitly stated in this Form 4 filing.

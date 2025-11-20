@@ -1,0 +1,29 @@
+Here is the structured list of key data points extracted from the provided text:
+
+*   **Report Name:**
+    *   FORM 4 - Statement of Changes in Beneficial Ownership
+
+*   **Financial Figures:**
+    *   *No specific Revenue, Net Income, EPS, operating margins, CAPEX, cash on hand, or debt levels were reported in this document.*
+    *   **Security Acquired Value (current transaction):** 3,632,414.901 Common Shares at $25.0576 per share
+    *   **Total Beneficial Ownership (after transaction):** 10,389,251.364 Common Shares of Overland Advantage
+
+*   **Strategic Decisions:**
+    *   **Acquisition of Common Shares:** Abu Dhabi Investment Authority (through its subsidiaries Platinum Falcon B 2018 RSC Limited and Platinum International Investment Holdings RSC Limited) acquired 3,632,414.901 Common Shares of Overland Advantage.
+    *   **Price per Share:** $25.0576 for the acquired shares.
+    *   **Reporting Persons' Role:** ADIA, Platinum International Investment Holdings RSC Limited, and Platinum Falcon B 2018 RSC Limited are designated as 10% Owners of Overland Advantage.
+
+*   **Guidance & Outlook:**
+    *   *No future projections, forecasts, or revisions to guidance were reported in this document.*
+
+*   **Key Names/Dates/Events:**
+    *   **Issuer:** Overland Advantage
+    *   **Reporting Person (Ultimate Parent):** Abu Dhabi Investment Authority (ADIA)
+    *   **Reporting Persons (Subsidiaries):** Platinum International Investment Holdings RSC Limited, Platinum Falcon B 2018 RSC Limited
+    *   **Transaction Date:** February 9, 2025
+    *   **Filing Date:** February 11, 2025 (based on signature dates)
+    *   **Event:** Purchase of Common Shares by a significant shareholder (10% owner).
+    *   **Correction Event:** A previous Form 4 filed on October 31, 2024, for Platinum Falcon's purchase of 1,799,118.223 Common Shares at $25.2956 (corrected from 1,799,422.884 at $25.2913) was noted and incorporated into the current beneficial ownership total.
+
+*   **Market Sentiment:**
+    *   *No direct quotes or language indicating market outlook or operational risk factors were reported in this document.*

@@ -1,0 +1,26 @@
+Here's a structured list of key data points extracted from the provided text:
+
+*   **Report Name**: FORM 4 - Statement of Changes in Beneficial Ownership
+
+*   **Financial Figures**:
+    *   Common Stock Transaction Price: $24.07 per share (for the reported sale)
+
+*   **Strategic Decisions**:
+    *   Sale of 300 shares of Common Stock by a 10% owner.
+
+*   **Guidance & Outlook**:
+    *   No forward-looking guidance or outlook provided in this document.
+
+*   **Key Names/Dates/Events**:
+    *   **Issuer**: General Growth Properties, Inc. (GGP)
+    *   **Reporting Persons**:
+        *   Abu Dhabi Investment Authority (ADIA)
+        *   Revere Holdings Limited
+    *   **Relationship to Issuer**: 10% Owner
+    *   **Transaction Date**: August 13, 2014
+    *   **Filing Date**: August 24, 2014
+    *   **Event**: Reporting of a direct sale transaction of GGP common stock by ADIA.
+    *   **Beneficial Ownership Post-Transaction**: 38,549,457 shares of Common Stock (includes shares held directly by Revere, warrants held by Revere, shares held directly by ADIA, and shares managed by external investment managers for ADIA).
+
+*   **Market Sentiment**:
+    *   No direct quotes or language indicating market outlook or operational risk factors are present.

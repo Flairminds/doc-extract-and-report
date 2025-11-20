@@ -1,0 +1,36 @@
+Here's the structured data extracted from the provided text:
+
+*   **Report Name:**
+    *   FORM 4: Statement of Changes in Beneficial Ownership
+
+*   **Financial Figures:**
+    *   None directly reported for General Growth Properties, Inc. (e.g., Revenue, Net Income, EPS, margins, CAPEX, cash on hand, or debt levels).
+    *   Transaction Price for Common Stock:
+        *   $28.7733 (on 04/07/2016)
+        *   $28.8671 (on 04/08/2016)
+
+*   **Strategic Decisions (Reporting Person Activity):**
+    *   **Common Stock Dispositions by Abu Dhabi Investment Authority (ADIA):**
+        *   600 shares disposed on 04/07/2016 at $28.7733
+        *   336 shares disposed on 04/08/2016 at $28.8671
+    *   **Beneficial Ownership Post-Transactions (as of 04/08/2016):**
+        *   38,478,639 shares of Common Stock.
+        *   Note 1: As of 04/08/2016, ADIA directly held 30,082,749 common shares and 5,549,327 warrants (representing rights to acquire 6,732,999 common shares). Additionally, ADIA may be deemed to beneficially own 1,662,891 additional common shares through external investment managers.
+
+*   **Guidance & Outlook:**
+    *   None present in this filing.
+
+*   **Key Names/Dates/Events:**
+    *   **Issuer:** General Growth Properties, Inc. (GGP)
+    *   **Reporting Person:** Abu Dhabi Investment Authority (ADIA)
+        *   Relationship to Issuer: Member of 10% owner group
+        *   Address: 211 Corniche Street, PO Box 3600, Abu Dhabi, C0
+    *   **Earliest Transaction Date:** 04/07/2016
+    *   **Reported Transaction Dates:**
+        *   04/07/2016
+        *   04/08/2016
+    *   **Filing Date:** 04/11/2016
+    *   **Signatory:** Mohamed Rashid Mohamed Obaid Almheiri, Authorized Signatory of Abu Dhabi Investment Authority
+
+*   **Market Sentiment:**
+    *   No direct quotes or language indicating market outlook or operational risk factors are present in this regulatory filing.

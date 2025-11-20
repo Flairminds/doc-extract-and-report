@@ -1,0 +1,24 @@
+Here is the structured list of key data points extracted from the provided text:
+
+*   **Report Name:**
+    *   FORM 4 - Statement of Changes in Beneficial Ownership
+*   **Financial Figures:**
+    *   **Transaction Type:** Purchase (P) of Common Stock
+    *   **Shares Acquired:** 5,540,093.309 shares
+    *   **Price per Share:** $14.4402
+    *   **Total Securities Beneficially Owned (Post-Transaction):** 25,046,252.801 shares of Common Stock
+    *   *(Note: Standard financial figures like Revenue, Net Income, EPS, operating margins, CAPEX, cash on hand, and debt levels are not present in a FORM 4 filing.)*
+*   **Strategic Decisions:**
+    *   **Increased Equity Stake:** Abu Dhabi Investment Authority (ADIA) and its controlled entities increased their beneficial ownership in Jefferies Credit Partners BDC Inc.
+    *   **Ownership Status:** ADIA and related entities are 10% owners of Jefferies Credit Partners BDC Inc.
+*   **Guidance & Outlook:**
+    *   *(No guidance or outlook information is available in this FORM 4 filing.)*
+*   **Key Names/Dates/Events:**
+    *   **Issuer:** Jefferies Credit Partners BDC Inc.
+    *   **Reporting Person(s):** Abu Dhabi Investment Authority (ADIA), Platinum International Investment Holdings RSC Limited, Platinum Falcon B 2018 RSC Limited
+    *   **Transaction Date:** October 22, 2025
+    *   **Filing Date (Signature Date):** October 24, 2025
+    *   **Signatories for ADIA:** Hamad Shahwan AlDhaheri (Authorized Signatory), Saif Surour AlMashghouni (Authorized Signatory)
+    *   **Signatories for Platinum Entities:** Ahmed Salem Abdulla AlNeyadi (Authorized Signatory), Mubarak Awad Qanazel AlAmeri (Authorized Signatory)
+*   **Market Sentiment:**
+    *   *(No direct quotes or language indicating market outlook or operational risk factors are available in this FORM 4 filing.)*

@@ -1,0 +1,49 @@
+Here is a structured list of key data points extracted from the provided text:
+
+*   **Report Name:**
+    *   Schedule 13G Filing by Abu Dhabi Investment Authority and Procific regarding Athene Holding Ltd.
+
+*   **Financial Figures:**
+    *   **Issuer:** Athene Holding Ltd.
+    *   **Security Class:** Class A Common Stock, par value $0.001 per share
+    *   **Total Class A Common Stock Outstanding (as of Sep 30, 2017, per 10-Q):** 120,108,463 shares
+    *   **Total Class A Common Stock Issuable upon Conversion of Class B (as of Sep 30, 2017, per 10-Q):** 69,544,914 shares
+    *   **Total Effective Class A Common Stock (for beneficial ownership calculation):** 189,653,377 shares
+    *   **Abu Dhabi Investment Authority (ADIA) Beneficial Ownership:**
+        *   Aggregate Amount Beneficially Owned: 10,559,021 shares
+        *   Percent of Class A Common Stock: 5.6%
+        *   Sole Dispositive Power: 28,585 shares
+        *   Shared Dispositive Power: 10,530,463 shares
+    *   **Procific Beneficial Ownership:**
+        *   Aggregate Amount Beneficially Owned: 10,530,463 shares
+        *   Percent of Class A Common Stock: 5.6%
+        *   Shared Dispositive Power: 10,530,463 shares
+    *   *Note: This Schedule 13G filing does not contain specific financial figures such as Revenue, Net Income, EPS, operating margins, CAPEX, cash on hand, or debt levels.*
+
+*   **Strategic Decisions:**
+    *   **Investment Holding:** Abu Dhabi Investment Authority (directly and through its wholly-owned subsidiary Procific) has acquired and holds a 5.6% beneficial ownership stake in Athene Holding Ltd.
+    *   **Investment Intent:** The securities were acquired and are held in the ordinary course of business, not for the purpose of or with the effect of changing or influencing the control of the issuer.
+
+*   **Guidance & Outlook:**
+    *   *No future projections, forecasts, or revisions to previous guidance are provided in this filing.*
+
+*   **Key Names/Dates/Events:**
+    *   **Issuer Name:** Athene Holding Ltd.
+    *   **Issuer Address:** 96 Pitts Bay Road, Pembroke, HM08, Bermuda
+    *   **Reporting Person 1:** Abu Dhabi Investment Authority (ADIA)
+        *   Citizenship/Organization: The Emirate of Abu Dhabi, United Arab Emirates (public institution wholly owned by the Emirate of Abu Dhabi)
+        *   Principal Business Address: 211 Corniche Street, P.O. Box 3600, Abu Dhabi, United Arab Emirates
+    *   **Reporting Person 2:** Procific
+        *   Citizenship/Organization: Cayman Islands, British West Indies (wholly owned subsidiary of ADIA)
+        *   Principal Business Address: Willow House, Cricket Square, P.O. Box 709, Grand Cayman, British West Indies KY1-1107
+    *   **CUSIP Number:** G0684D107
+    *   **Date of Event Requiring Filing:** December 8, 2017
+    *   **Filing Date:** December 18, 2017
+    *   **Regulatory Filing Type:** SCHEDULE 13G under Rule 13d-1(c) of the Securities Exchange Act of 1934
+    *   **Reference Document:** Issuer’s Quarterly Report on Form 10-Q filed on November 7, 2017 (for shares outstanding as of September 30, 2017)
+    *   **Authorized Signatories (ADIA):** Hamad Shahwan Surour Shahwan AlDhaheri, Mohamed Ahmed Darwish Karam AlQubaisi
+    *   **Authorized Signatories (Procific):** Mohamed Fahed Mohamed Abdulla AlMazrouei, Ahmed Abdullatif Ahmed Ibrahim Al Mosa
+
+*   **Market Sentiment:**
+    *   **Passive Investment Stance:** The reporting persons explicitly certified that the securities were acquired and are held "in the ordinary course of business and were not acquired and are not held for the purpose of or with the effect of changing or influencing the control of the issuer of the securities." This implies a non-activist or non-controlling investment approach.
+    *   **Operational Risk Factors (Implied):** The beneficial ownership percentage "does not give effect to certain provisions of the Issuer’s bylaws that would limit the Reporting Persons’ voting rights," indicating potential limitations on the reporting persons' influence despite their ownership percentage.

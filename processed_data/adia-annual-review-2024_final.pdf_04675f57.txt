@@ -1,0 +1,95 @@
+Here is the structured list of key data points extracted from the provided text:
+
+**Report Name:**
+*   2024 ADIA Review
+
+**Financial Figures:**
+*   **ADIA 20-Year Annualized Rate of Return (as of 31 Dec 2024):** 6.3% (provisional)
+*   **ADIA 30-Year Annualized Rate of Return (as of 31 Dec 2024):** 7.1% (provisional)
+*   **ADIA 20-Year Annualized Rate of Return (2023):** 6.4%
+*   **ADIA 30-Year Annualized Rate of Return (2023):** 6.8%
+*   **MSCI Index (2024):** Up 19%
+*   **MSCI World Index (2024):** Up 17%
+*   **S&P 500 Index (2024):** Up 25%
+*   **Nikkei 225 (2024):** Up 18%
+*   **Global Buyout Activity (2024):** Grew by >30% from previous year
+*   **Mid-market Buyouts (Deal Value):** $500 million - $2 billion
+*   **Global Private Equity Fundraising (2024):** Declined by >20% compared to previous year
+*   **Infrastructure Investment (GMR Airports):** $750 million
+*   **Infrastructure Investment (AlphaGen Power Platform):** $500 million
+*   **Infrastructure Acquisition (Landmark Dividend):** 40% stake
+*   **Federal Reserve Rate Cut (Sept 2024):** 50 basis points, followed by 25 basis points
+*   **Bank of Japan Rate Hike (2024):** From 0% to 25 basis points
+*   **US Electricity Consumption Growth Projection:** 3% annually until 2030
+
+**Strategic Decisions:**
+*   **Organizational Transformation:** Implemented a scientific, data-driven approach, investing in in-house quantitative and data analysis capabilities.
+*   **Portfolio Diversification:** Broadened investable universe, enhanced ability to capture long-term trends and time-bound opportunities.
+*   **Investment Strategy Evolution:**
+    *   Dynamic approach to private credit.
+    *   Expanded flexible investment across broader equity and equity-related strategies.
+    *   Increased allocations to dynamic, systematic, and alpha-generating strategies in Equities.
+    *   Diversified active equity exposure with market-neutral and absolute return strategies.
+    *   Commitment to liquid fixed income portfolio with absolute return target above risk-free rate, utilizing internal and external strategies.
+    *   Alternative Investments Department (AID) contributed strong absolute returns independent of equity beta.
+    *   Built out managed account platform for AID.
+*   **Private Equity Actions:**
+    *   Continued integrated approach across directs, funds, and platforms.
+    *   Deployed substantial capital into secondary market LP portfolios.
+    *   Collaborated with managers to launch differentiated platforms (AGL Private Credit, Pemberton NAV Strategic Financing, Polus Capital Special Situations).
+    *   Invested in technology (Qlik, digital consultancies, AI-native cybersecurity), healthcare (Dechra, Suven Pharma), industrials (Pye-Barker), financials (Fisher Investments, Hargreaves Lansdown), consumer (Newland Commercial Management, Purplle).
+    *   Partially or fully exited positions (e.g., Policy Expert).
+*   **Real Estate Actions:**
+    *   Expanded private credit exposure across US, Europe, India, Australia, South Korea.
+    *   Increased exposure to data centers in the United States.
+    *   Selectively exited completed investments (e.g., UK shopping centre, hotel portfolio).
+    *   Increased presence in mainstream residential, student housing, and senior living in UK and US.
+*   **Infrastructure Actions:**
+    *   Invested in India’s GMR Airports ($750M) and Indonesian toll roads.
+    *   Invested in AlphaGen power infrastructure platform in US ($500M).
+    *   Acquired 40% stake in Landmark Dividend (digital infrastructure, communication, renewable power).
+    *   Pursued selective private credit and secondary transactions.
+    *   Crystallized gains in listed infrastructure assets.
+*   **Operational Enhancements:**
+    *   Integrated middle and back office (MBO) functions, consolidating technology systems.
+    *   Targeted recruitment in data curation, analysis, AI, ML, systematic investing (over 50% of new hires in 2024).
+    *   Quantitative Research & Development (QRD) unit introduced new systematic strategies and is unifying data platform.
+    *   Partnering with academic institutions for AI, data science, mathematics, and statistics programs.
+
+**Guidance & Outlook:**
+*   **2025 Equity Market Expectations:** More moderate gains and increased investor caution after two strong years.
+*   **Global Economic Backdrop (2025):** Likely to remain complex.
+*   **Inflation Outlook (2025):** Expected to stabilize or edge slightly higher, even with subdued growth.
+*   **Central Bank Policies (2025):** May adopt more accommodating monetary policies, risking slightly higher inflation.
+*   **Infrastructure Investment Outlook:** Broader effort to address underinvestment; annual needs projected to reach trillions of dollars.
+*   **Technology & AI:** Will remain at the forefront, poised to transform society by driving efficiencies and unlocking new possibilities.
+*   **Alternative Investments Outlook:** AID to continue as a diversifier, generating absolute returns through uncorrelated liquid hedge fund strategies.
+*   **Private Equity Outlook:** PED to continue delivering tailored capital solutions, seeking monetization opportunities, and adapting to market dynamics.
+*   **Real Estate Outlook:** Market likely to evolve rapidly, requiring flexibility, agility, innovation, and robust data analysis.
+*   **Infrastructure Outlook (Early 2025):** Deal activity subdued but with emerging signs of increase; favorable conditions for capital deployment and asset rotation if monetary policy is stable and trade tensions dissipate.
+*   **Recruitment Focus (2025):** Continued growth in QRD team, adding data scientists, engineers, ML researchers, and systematic portfolio managers.
+
+**Key Names/Dates/Events:**
+*   **Year of Review:** 2024
+*   **Performance Measurement Date:** 31 December 2024
+*   **Managing Director:** Hamed bin Zayed Al Nahyan
+*   **Board of Directors (Chairman):** H.H. Sheikh Tahnoun bin Zayed Al Nahyan
+*   **Board of Directors (New Appointment):** H.E. Dr. Ahmed Mubarak Al Mazrouei (effective Jan 1, 2025)
+*   **IPO:** Galderma (ADIA investor since 2019)
+*   **Event:** Inaugural ADIA Infrastructure Forum (2024)
+*   **Event:** ADIA Lab Symposium (expanded to three days in 2024, focused on AI)
+*   **Event:** International Summer School on "Trustworthy, Safe, and Governable AI" (2024, in collaboration with University of Granada, Spain)
+*   **Talent Development:** 10 UAE nationals enrolled in PhD programmes (2024)
+
+**Market Sentiment:**
+*   **2024 Market Overview:** "Global markets in 2024 were a study in contrasts, in which economic, earnings, and technology-related optimism propelled risk assets to their second consecutive year of significant gains, even as geopolitical and structural risks mounted."
+*   **Early 2024 Expectations:** "Tempered expectations amidst concerns about elevated equity valuations and the impact of persistent inflationary pressures on the trajectory of interest rates."
+*   **Inflation & Economy:** "Inflation moderated while key economic metrics including employment, consumer expenditure, and GDP growth remained resilient."
+*   **Technology Sentiment:** "Hopes of an AI-driven revolution in growth and productivity largely overshadowed valuation concerns."
+*   **Equity Market Concentration:** "Market concentration has reached historically elevated levels in the U.S., with the top 10 stocks accounting for almost 40% of the S&P 500’s market capitalisation. This poses challenges for portfolio managers."
+*   **2025 Market Risks:** "Modest economic growth and potential trade headwinds could present challenges in the year ahead."
+*   **Fixed Income Volatility:** "Fixed income markets remained volatile in 2024, with diverging global growth, sustained inflation and shifting central bank policies contributing to rising long-term yields."
+*   **Credit Market Resilience:** "Credit markets showed resilience, bolstered by low default rates, solid fundamentals, and reduced core interest rates."
+*   **Private Equity Challenges:** "Private equity firms faced headwinds in 2024 as Limited Partners (LPs), hampered by liquidity constraints, closely scrutinised returns before committing new capital."
+*   **Real Estate Headwinds:** "Marked by high interest rates and ongoing geopolitical uncertainty, which fed volatility and evolving investor sentiment."
+*   **Infrastructure Resilience:** "Proved resilient in 2024 despite a complex macroeconomic backdrop. In most cases, performance across the asset class met expectations due to the inherently stable cashflows and long-term contracted revenues."

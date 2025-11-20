@@ -1,0 +1,29 @@
+Here is a structured list of key financial data points extracted from the provided text:
+
+**Report Name:** Lenskart Funding Round Analysis
+
+**Financial Figures:**
+*   Current Funding Round: $500 million (from Abu Dhabi Investment Authority)
+*   Company Valuation: $4.5 billion (maintained)
+*   Total Funding Raised to Date: $1.5 billion (primary and secondary rounds over 12 years)
+*   *Note: Revenue, Net Income, EPS, operating margins, CAPEX, cash on hand, and debt levels were not provided in the text.*
+
+**Strategic Decisions:**
+*   **Investment:** Secured a definitive agreement to raise $500 million from Abu Dhabi Investment Authority (ADIA).
+*   **Purpose of Investment:** To expand offerings and prepare for international markets.
+*   **Share Transaction:** ADIA's investment includes a secondary purchase of shares from Lenskart's early backers.
+*   **Business Strategy:** Focus on undercutting competition and offering premium glasses at affordable prices.
+
+**Guidance & Outlook:**
+*   Future Plans: Expand offerings and prepare for international market entry.
+
+**Key Names/Dates/Events:**
+*   **Company:** Lenskart (referred to as "Scott" initially in the transcript).
+*   **Key Investor:** Abu Dhabi Investment Authority (ADIA).
+*   **Early Backers/Investors:** SoftBank, Alpha Wave Global.
+*   **Data Source:** Traxcn (data intelligence platform).
+*   **Event:** $500 million funding agreement announcement.
+*   **Timeframe:** Over the past 12 years (total funding accumulation).
+
+**Market Sentiment:**
+*   **Confidence in Value:** ADIA invested "irrespective of the market downturn," indicating perceived value and resilience of Lenskart amidst broader economic challenges.

@@ -1,0 +1,36 @@
+Here is the structured list of key data points extracted from the provided text:
+
+**Report Name:**
+*   SCHEDULE 13G/A (Amendment No. 1) for Athene Holding Ltd.
+
+**Financial Figures:**
+*   Not Applicable (This filing type does not typically contain financial performance metrics like Revenue, Net Income, EPS, etc.)
+
+**Strategic Decisions:**
+*   **Stake Reduction:** Reporting Persons (Abu Dhabi Investment Authority and Procific) have ceased to be beneficial owners of more than five percent of Athene Holding Ltd.'s Class A Common Stock. This indicates a significant reduction in their ownership stake.
+
+**Guidance & Outlook:**
+*   Not Applicable (This filing type does not contain future projections or forecasts.)
+
+**Key Names/Dates/Events:**
+*   **Issuer:** Athene Holding Ltd.
+*   **Security Type:** Class A Common Stock, par value $0.001 per share
+*   **CUSIP Number:** G0684D107
+*   **Date of Event Triggering Filing:** January 16, 2018
+*   **Filing Date:** January 18, 2018
+*   **Reporting Person 1:** Abu Dhabi Investment Authority (ADIA)
+    *   **Citizenship/Place of Organization:** The Emirate of Abu Dhabi, United Arab Emirates (public institution wholly owned by the Emirate of Abu Dhabi).
+    *   **Beneficial Ownership:** 28,585 shares
+    *   **Percentage of Class A Common Stock:** 0.015%
+    *   **Sole Dispositive Power:** 28,585 shares
+    *   **Parent-Subsidiary Relationship:** Procific is a wholly owned subsidiary of ADIA; ADIA may be deemed beneficial owner of shares held by Procific.
+*   **Reporting Person 2:** Procific
+    *   **Citizenship/Place of Organization:** Cayman Islands, British West Indies
+    *   **Beneficial Ownership:** 0 shares
+    *   **Percentage of Class A Common Stock:** 0%
+*   **Basis for Percentage Calculation:** 189,653,377 shares of Class A common stock outstanding (as of September 30, 2017), including shares issuable upon conversion of Class B common stock.
+*   **Authorized Signatories (ADIA):** Ahmed Mohamed Ghubash Saeed AlMarri, Mohamed Ahmed Darwish Karam AlQubaisl
+*   **Authorized Signatories (Procific):** Mohamed Fahed Mohamed Abdulla AlMazrouel, Humaid Bin Butti Bin Humaid Bin Bishr AlMarri
+
+**Market Sentiment:**
+*   Not Applicable (The document is a regulatory compliance filing and does not contain direct quotes or language indicating market outlook or operational risk factors. It contains standard legal certification regarding the purpose of acquisition: "in the ordinary course of business and were not acquired and are not held for the purpose of or with the effect of changing or influencing the control of the issuer.")
